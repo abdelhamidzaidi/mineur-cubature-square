@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite them as below."
+title: "Supplementary material for: Mineur's method revisited: exact cubature formulas on the square and certified formulas through degree 23"
+version: "4.0.0"
+date-released: 2026-11-23
+license: MIT
+authors:
+  - family-names: "Taieb Zaidi"
+    given-names: "Abdelhamid"
+    orcid: "https://orcid.org/0000-0003-1305-4959"
+    affiliation: "Department of Mathematics, College of Science, Qassim University"
+keywords:
+  - cubature
+  - fully symmetric formulas
+  - Gröbner bases
+  - interval arithmetic
+  - Krawczyk test
+  - certified computation

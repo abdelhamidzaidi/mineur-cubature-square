@@ -1,0 +1,4 @@
+k=9 N=72 cfg=(0, 0, 6, 6) ok=False res=1.2e-01 info=(25, []) done=25 t=12s
+k=9 N=72 cfg=(0, 1, 5, 6) ok=False res=5.1e-02 info=(25, []) done=25 t=29s
+k=9 N=72 cfg=(0, 2, 4, 6) ok=True res=1.9e-15 info=14 done=25 t=38s
+RESULT 9 72 (0, 2, 4, 6)

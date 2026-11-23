@@ -1,0 +1,19 @@
+\begin{table}[ht]
+\centering
+\caption{FS formulas with real nodes that are not PI, among the configurations of \cref{tab:exact} with the minimal node counts and with $28$ nodes for degree $11$. For each formula the quantities that violate the PI conditions are given; they are certified by Arb ball arithmetic, the values shown being rounded midpoints of balls computed with $2000$-bit precision and stored, printed to $20$ digits, with radius below $10^{-19}$. ``Exterior node'' means a node strictly outside the closed square; no formula has a node on its boundary.}\label{tab:nonpi}
+\small
+\begin{tabular}{@{}rrcp{7.2cm}l@{}}
+\toprule
+$m$ & $N$ & configuration & violated condition (certified) & type\\
+\midrule
+9 & 20 & $(0,2,1,1)$ & axis orbit with $A=1.25715>1$ & exterior node\\
+11 & 25 & $(1,2,2,1)$ & $W=-5.18229<0$ & weight\\
+11 & 25 & $(1,2,2,1)$ & axis orbit with $A=1.09078>1$ & exterior node\\
+11 & 28 & $(0,1,2,2)$ & orbit $\Orb_3$ with $a^2=1.07647>1$ & exterior node\\
+11 & 28 & $(0,3,0,2)$ & $W=-0.000128395<0$; axis orbit with $A=1.99164>1$ & weight, exterior node\\
+13 & 36 & $(0,2,3,2)$ & axis orbit with $A=1.17952>1$; diagonal orbit with $A=1.0026>1$ & exterior node\\
+13 & 36 & $(0,3,2,2)$ & $W=-6.93242\times10^{-6}<0$; axis orbit with $A=2.15666>1$ & weight, exterior node\\
+13 & 36 & $(0,3,2,2)$ & $W=-0.0013048<0$; axis orbit with $A=1.17003>1$ & weight, exterior node\\
+\bottomrule
+\end{tabular}
+\end{table}

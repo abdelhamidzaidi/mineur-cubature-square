@@ -1,0 +1,7 @@
+  k=11 N=108 cfg=(0, 0, 3, 12) ok=False res=2.1e-02 tries=(40, []) t=44s
+  k=11 N=108 cfg=(0, 1, 2, 12) ok=False res=1.1e-03 tries=(40, []) t=89s
+  k=11 N=108 cfg=(0, 2, 1, 12) ok=False res=3.2e-15 tries=(40, ['negw']) t=130s
+  k=11 N=108 cfg=(0, 3, 0, 12) ok=False res=1.3e-04 tries=(40, []) t=169s
+  k=11 N=109 cfg=(1, 0, 1, 13) ok=False res=7.3e-03 tries=(40, []) t=204s
+  k=11 N=109 cfg=(1, 1, 0, 13) ok=True res=3.3e-15 tries=23 t=227s
+k 11 deg 23 found 109 cfg (1, 1, 0, 13)

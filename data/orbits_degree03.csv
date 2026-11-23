@@ -1,0 +1,4 @@
+# fully symmetric formula of degree 3, N = 4 nodes, configuration (n0,n1,n2,n3) = (0, 0, 1, 0)
+# values are midpoints of the certified enclosures rounded to 50 significant digits; enclosure half-widths <= 2.37e-120; full enclosures in enclosures_degree03.csv
+type,a,b,node_weight,orbit_total_weight
+2,0.57735026918962576450914878050195745564760175127013,0.57735026918962576450914878050195745564760175127013,1.0,4.0

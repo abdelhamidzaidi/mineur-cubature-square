@@ -1,0 +1,17 @@
+  k=6 N=36 cfg=(0, 2, 3, 2) ok=False res=2.3e-15 tries=(100, ['ext']) t=15s
+  k=6 N=36 cfg=(0, 3, 2, 2) ok=False res=1.4e-15 tries=(100, ['negw+ext']) t=34s
+  k=6 N=37 cfg=(1, 1, 2, 3) ok=True res=2.8e-15 tries=1 t=34s
+k 6 deg 13 found 37 cfg (1, 1, 2, 3)
+  k=7 N=44 cfg=(0, 2, 5, 2) ok=False res=1.0e-01 tries=(100, []) t=18s
+  k=7 N=44 cfg=(0, 3, 4, 2) ok=False res=1.7e-15 tries=(100, ['negw+ext']) t=56s
+  k=7 N=44 cfg=(0, 4, 3, 2) ok=False res=7.2e-02 tries=(100, []) t=93s
+  k=7 N=44 cfg=(0, 5, 2, 2) ok=False res=4.8e-01 tries=(100, []) t=124s
+  k=7 N=45 cfg=(1, 1, 4, 3) ok=False res=4.7e-02 tries=(100, []) t=145s
+  k=7 N=45 cfg=(1, 2, 3, 3) ok=False res=3.0e-15 tries=(100, ['negw']) t=172s
+  k=7 N=45 cfg=(1, 3, 2, 3) ok=False res=1.8e-15 tries=(100, ['negw', 'negw+ext']) t=203s
+  k=7 N=45 cfg=(1, 4, 1, 3) ok=False res=1.5e-01 tries=(100, []) t=224s
+  k=7 N=48 cfg=(0, 0, 4, 4) ok=False res=4.7e-02 tries=(100, []) t=248s
+  k=7 N=48 cfg=(0, 1, 3, 4) ok=True res=1.3e-15 tries=22 t=253s
+k 7 deg 15 found 48 cfg (0, 1, 3, 4)
+  k=8 N=57 cfg=(1, 2, 4, 4) ok=True res=2.4e-15 tries=43 t=24s
+k 8 deg 17 found 57 cfg (1, 2, 4, 4)

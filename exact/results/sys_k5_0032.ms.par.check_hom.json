@@ -1,0 +1,25 @@
+{
+ "D": 12,
+ "squarefree": true,
+ "g_coprime_to_f": true,
+ "sound": true,
+ "degenerate_solutions_any_criterion": 0,
+ "degeneracies": {
+  "W20=0": 0,
+  "A20=0": 0,
+  "W21=0": 0,
+  "A21=0": 0,
+  "W22=0": 0,
+  "A22=0": 0,
+  "W30=0": 0,
+  "S30^2-4P30=0": 0,
+  "P30=0": 0,
+  "W31=0": 0,
+  "S31^2-4P31=0": 0,
+  "P31=0": 0,
+  "A20=A21": 0,
+  "A20=A22": 0,
+  "A21=A22": 0,
+  "S30=S31 and P30=P31": 0
+ }
+}

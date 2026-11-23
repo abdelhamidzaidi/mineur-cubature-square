@@ -1,0 +1,1 @@
+  k=10 N=84 cfg=(0, 3, 6, 6) ok=False res=1.01e-02 tries=40 t=184s

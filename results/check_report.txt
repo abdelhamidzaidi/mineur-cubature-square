@@ -1,0 +1,16 @@
+1. Counting functions and bounds, k = 0..200
+   N*(k) closed form = brute force for k<=200; B(k)=M(k)+[k=2 mod 4] by brute force for k<=30; identities (2.3) and Lemma 6.2 checked: OK
+2. Computed formulas (from certificates)
+   degree  1: N=  1 u= 1 E= 1 B=  1 N*=  1 GL=  1 saving=  0.0% ceil(N_E)=  1 WV=- DW=- checks=OK
+   degree  3: N=  4 u= 2 E= 2 B=  4 N*=  4 GL=  4 saving=  0.0% ceil(N_E)=  4 WV=- DW=- checks=OK
+   degree  5: N=  8 u= 4 E= 4 B=  8 N*=  8 GL=  9 saving= 11.1% ceil(N_E)=  7 WV=8 DW=8 checks=OK
+   degree  7: N= 12 u= 6 E= 6 B= 12 N*= 12 GL= 16 saving= 25.0% ceil(N_E)= 12 WV=12 DW=12 checks=OK
+   degree  9: N= 20 u= 9 E= 9 B= 17 N*= 20 GL= 25 saving= 20.0% ceil(N_E)= 19 WV=20 DW=20 checks=OK
+   degree 11: N= 28 u=12 E=12 B= 24 N*= 25 GL= 36 saving= 22.2% ceil(N_E)= 26 WV=28 DW=28 checks=OK
+   degree 13: N= 37 u=16 E=16 B= 32 N*= 36 GL= 49 saving= 24.5% ceil(N_E)= 35 WV=37 DW=37 checks=OK
+   degree 15: N= 48 u=20 E=20 B= 40 N*= 44 GL= 64 saving= 25.0% ceil(N_E)= 46 WV=48 DW=48 checks=OK
+   degree 17: N= 57 u=25 E=25 B= 49 N*= 57 GL= 81 saving= 29.6% ceil(N_E)= 57 WV=60 DW=57 checks=OK
+   degree 19: N= 72 u=30 E=30 B= 60 N*= 68 GL=100 saving= 28.0% ceil(N_E)= 70 WV=72 DW=72 checks=OK
+   degree 21: N= 85 u=36 E=36 B= 72 N*= 84 GL=121 saving= 29.8% ceil(N_E)= 85 WV=85 DW=85 checks=OK
+   degree 23: N=101 u=42 E=42 B= 84 N*= 96 GL=144 saving= 29.9% ceil(N_E)=100 WV=- DW=101 checks=OK
+OVERALL: all checks passed

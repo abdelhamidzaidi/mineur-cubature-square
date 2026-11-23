@@ -1,0 +1,19 @@
+{
+ "D": 8,
+ "squarefree": true,
+ "g_coprime_to_f": true,
+ "sound": true,
+ "degenerate_solutions_any_criterion": 0,
+ "degeneracies": {
+  "W10=0": 0,
+  "A10=0": 0,
+  "W11=0": 0,
+  "A11=0": 0,
+  "W20=0": 0,
+  "A20=0": 0,
+  "W30=0": 0,
+  "S30^2-4P30=0": 0,
+  "P30=0": 0,
+  "A10=A11": 0
+ }
+}

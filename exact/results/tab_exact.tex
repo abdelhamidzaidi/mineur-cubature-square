@@ -1,0 +1,41 @@
+\begin{table}[ht]
+\centering
+\caption{Complete solution of the moment systems of the feasible configurations with few nodes and $u\le E(k)$; configurations with $u>E(k)$ give positive-dimensional systems and are not included. Columns: $u-E(k)$; the computations establishing the result, as defined in \cref{subsec:exact-method} (D: deterministic Gröbner basis over $\Q$; P: verified rational parametrization and certified classification of the real solutions; M: msolve only; M2: msolve and Singular's \texttt{modStd}); the number $D$ of complex solutions ($\emptyset$: inconsistent system), which equals $\operatorname{vdim}I_c$; the number of degenerate solutions; and the numbers of formulas, that is, of $H_c$-orbits of nondegenerate solutions, with real nodes, with real nodes and positive weights, and PI. A dash means that the column does not apply because the system has no complex solution; a zero means that solutions exist but none of the stated kind. Every feasible configuration with fewer nodes than the minimum, and every one with the minimal node count and $u\le E(k)$, is listed; configurations not in the table were not needed for the results of \cref{subsec:minimal}.}\label{tab:exact}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rrcrlrrccc@{}}
+\toprule
+$m$ & $N$ & $(n_0,n_1,n_2,n_3)$ & $u-E$ & verified by & $D$ & degen. & real nodes & positive & PI\\
+\midrule
+9 & 17 & $(1,1,1,1)$ & $-1$ & D & $\emptyset$ & -- & -- & -- & --\\
+9 & 20 & $(0,1,2,1)$ & $0$ & D+P & 4 & 0 & 1 & 1 & 1\\
+9 & 20 & $(0,2,1,1)$ & $0$ & D+P & 8 & 0 & 2 & 2 & 1\\
+11 & 24 & $(0,0,2,2)$ & $-2$ & D & $\emptyset$ & -- & -- & -- & --\\
+11 & 24 & $(0,1,1,2)$ & $-2$ & D & $\emptyset$ & -- & -- & -- & --\\
+11 & 24 & $(0,2,0,2)$ & $-2$ & D & $\emptyset$ & -- & -- & -- & --\\
+11 & 24 & $(0,1,3,1)$ & $-1$ & D & $\emptyset$ & -- & -- & -- & --\\
+11 & 24 & $(0,2,2,1)$ & $-1$ & D & $\emptyset$ & -- & -- & -- & --\\
+11 & 24 & $(0,3,1,1)$ & $-1$ & D & $\emptyset$ & -- & -- & -- & --\\
+11 & 25 & $(1,0,0,3)$ & $-2$ & D & $\emptyset$ & -- & -- & -- & --\\
+11 & 25 & $(1,0,2,2)$ & $-1$ & D & $\emptyset$ & -- & -- & -- & --\\
+11 & 25 & $(1,1,1,2)$ & $-1$ & D & $\emptyset$ & -- & -- & -- & --\\
+11 & 25 & $(1,2,0,2)$ & $-1$ & D & $\emptyset$ & -- & -- & -- & --\\
+11 & 25 & $(1,1,3,1)$ & $0$ & D & $\emptyset$ & -- & -- & -- & --\\
+11 & 25 & $(1,2,2,1)$ & $0$ & D+P & 8 & 0 & 2 & 1 & 0\\
+11 & 25 & $(1,3,1,1)$ & $0$ & D & $\emptyset$ & -- & -- & -- & --\\
+11 & 28 & $(0,0,1,3)$ & $-1$ & M & $\emptyset$ & -- & -- & -- & --\\
+11 & 28 & $(0,1,0,3)$ & $-1$ & M & $\emptyset$ & -- & -- & -- & --\\
+11 & 28 & $(0,0,3,2)$ & $0$ & D+P & 12 & 0 & 0 & 0 & 0\\
+11 & 28 & $(0,1,2,2)$ & $0$ & M+P & 28 & 0 & 4 & 4 & 3\\
+11 & 28 & $(0,2,1,2)$ & $0$ & M2+P & 36 & 0 & 0 & 0 & 0\\
+11 & 28 & $(0,3,0,2)$ & $0$ & D+P & 12 & 0 & 1 & 0 & 0\\
+13 & 32 & $(0,2,2,2)$ & $-2$ & M & $\emptyset$ & -- & -- & -- & --\\
+13 & 33 & $(1,1,1,3)$ & $-2$ & M & $\emptyset$ & -- & -- & -- & --\\
+13 & 33 & $(1,2,2,2)$ & $-1$ & M & $\emptyset$ & -- & -- & -- & --\\
+13 & 36 & $(0,1,2,3)$ & $-1$ & M & $\emptyset$ & -- & -- & -- & --\\
+13 & 36 & $(0,2,1,3)$ & $-1$ & M & $\emptyset$ & -- & -- & -- & --\\
+13 & 36 & $(0,2,3,2)$ & $0$ & M+P & 192 & 0 & 1 & 1 & 0\\
+13 & 36 & $(0,3,2,2)$ & $0$ & M+P & 192 & 0 & 2 & 0 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,56 @@
+[
+ {
+  "A10": "[0.9221371030171004010256800 +/- 4.41e-26]",
+  "krawczyk": true,
+  "rho": "3.7345e-51",
+  "checks": {
+   "positive_weights": true,
+   "interior": true,
+   "a_greater_b": true,
+   "distinct_generators": true
+  },
+  "margins": {
+   "min_node_weight": "0.0210787750268",
+   "min_coordinate": "0.217325303753",
+   "max_coordinate": "0.960279700409",
+   "min_a_minus_b": "0.269727274681"
+  },
+  "parametrized_solution_in_box": true
+ },
+ {
+  "A10": "[0.5106786424745517174354844 +/- 1.50e-26]",
+  "krawczyk": true,
+  "rho": "1.6951e-51",
+  "checks": {
+   "positive_weights": true,
+   "interior": true,
+   "a_greater_b": true,
+   "distinct_generators": true
+  },
+  "margins": {
+   "min_node_weight": "0.044074569115",
+   "min_coordinate": "0.273657210171",
+   "max_coordinate": "0.951630388784",
+   "min_a_minus_b": "0.136064955094"
+  },
+  "parametrized_solution_in_box": true
+ },
+ {
+  "A10": "[0.6089634073793538133866251 +/- 2.12e-26]",
+  "krawczyk": true,
+  "rho": "1.1391e-51",
+  "checks": {
+   "positive_weights": true,
+   "interior": true,
+   "a_greater_b": true,
+   "distinct_generators": true
+  },
+  "margins": {
+   "min_node_weight": "0.0725721805265",
+   "min_coordinate": "0.229790017104",
+   "max_coordinate": "0.962170751608",
+   "min_a_minus_b": "0.0981761501166"
+  },
+  "parametrized_solution_in_box": true
+ }
+]

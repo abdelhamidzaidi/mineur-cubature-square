@@ -1,0 +1,2 @@
+  k=7 N=44 cfg=(0, 2, 5, 2) ok=False res=1.04e-01 tries=60 t=47s
+  k=7 N=44 cfg=(0, 3, 4, 2) ok=False res=7.31e-02 tries=60 t=150s

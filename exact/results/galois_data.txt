@@ -1,0 +1,14 @@
+minimal polynomial data for A10 from the parametrization: [['324930375*x^7 + (-1195540500)*x^6 + 1821078875*x^5 + (-1482474750)*x^4 + 692307380*x^3 + (-183939960)*x^2 + 25506556*x + (-1419144)', 4]]
+chi = 324930375*x^7 + (-1195540500)*x^6 + 1821078875*x^5 + (-1482474750)*x^4 + 692307380*x^3 + (-183939960)*x^2 + 25506556*x + (-1419144)
+factorization over Z: (1, [(324930375*x^7 + (-1195540500)*x^6 + 1821078875*x^5 + (-1482474750)*x^4 + 692307380*x^3 + (-183939960)*x^2 + 25506556*x + (-1419144), 1)])
+discriminant = 7559783377783352106573165811931857417966369883160576000000000000000000000
+prime factorization of the discriminant: {2: 38, 3: 2, 5: 21, 7: 4, 11: 8, 181: 1, 18307: 1, 277785707584513357: 1, 13527502433: 1}
+17 divides the leading coefficient: False; 17 divides the discriminant: False
+chi mod 17 = 8 * (x^2 + 8*x + 10) * (x^5 + x^4 + 7*x^3 + 4*x^2 + 16*x + 7)   degrees [2, 5]
+roots of chi (Arb): [0.183666806574721 +/- 3.68e-18], [0.217159041974349 +/- 4.31e-17], [0.510678642474552 +/- 2.83e-16], [0.594947607246081 +/- 3.90e-16], [0.608963407379354 +/- 1.87e-16], [0.641821780385651 +/- 1.32e-16], [0.922137103017100 +/- 4.02e-16]
+certificate_degree11_0122_A10_0.51067864.json: Krawczyk inclusion True; a^2 in [0.510678642474551717435484385063 +/- 2.55e-31]; overlaps roots of chi with index [2] (1-based [3])
+certificate_degree11_0122_A10_0.60896341.json: Krawczyk inclusion True; a^2 in [0.608963407379353813386625078840 +/- 2.55e-31]; overlaps roots of chi with index [4] (1-based [5])
+certificate_degree11_0122_A10_0.9221371.json: Krawczyk inclusion True; a^2 in [0.922137103017100401025680044098 +/- 1.29e-31]; overlaps roots of chi with index [6] (1-based [7])
+parametrized solution A10 = [0.9221371030171004010256800 +/- 4.41e-26]: in certified box: True
+parametrized solution A10 = [0.5106786424745517174354844 +/- 1.50e-26]: in certified box: True
+parametrized solution A10 = [0.6089634073793538133866251 +/- 2.12e-26]: in certified box: True

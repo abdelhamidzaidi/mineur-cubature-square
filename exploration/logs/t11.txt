@@ -1,0 +1,15 @@
+k=11 N=101 cfg=(1, 0, 7, 9) ok=False res=9.3e-02 info=(25, []) done=25 t=27s
+k=11 N=101 cfg=(1, 1, 6, 9) ok=False res=3.8e-02 info=(25, []) done=25 t=62s
+k=11 N=101 cfg=(1, 2, 5, 9) ok=False res=1.7e-03 info=(25, []) done=25 t=98s
+k=11 N=101 cfg=(1, 3, 4, 9) ok=False res=2.1e-02 info=(25, []) done=25 t=131s
+k=11 N=101 cfg=(1, 4, 3, 9) ok=False res=3.1e-04 info=(25, []) done=25 t=168s
+k=11 N=101 cfg=(1, 5, 2, 9) ok=False res=1.0e-02 info=(25, []) done=25 t=205s
+k=11 N=101 cfg=(1, 6, 1, 9) ok=False res=2.0e-02 info=(25, []) done=25 t=242s
+k=11 N=101 cfg=(1, 7, 0, 9) ok=False res=2.6e-02 info=(25, []) done=25 t=277s
+k=11 N=101 cfg=(1, 0, 7, 9) ok=False res=9.3e-02 info=(25, []) done=50 t=305s
+k=11 N=101 cfg=(1, 1, 6, 9) ok=False res=3.8e-02 info=(25, []) done=50 t=339s
+k=11 N=101 cfg=(1, 2, 5, 9) ok=False res=2.5e-15 info=(25, ['other']) done=50 t=372s
+k=11 N=101 cfg=(1, 3, 4, 9) ok=False res=1.2e-01 info=(25, []) done=50 t=406s
+k=11 N=101 cfg=(1, 4, 3, 9) ok=False res=1.1e-03 info=(25, []) done=50 t=460s
+k=11 N=101 cfg=(1, 5, 2, 9) ok=False res=6.1e-03 info=(25, []) done=50 t=506s
+k=11 N=101 cfg=(1, 6, 1, 9) ok=False res=3.7e-02 info=(25, []) done=50 t=564s

@@ -1,0 +1,25 @@
+Deterministic computations that were attempted but did not finish (2026-11-22, 2-core machine, 8 GB)
+
+1. Singular slimgb over Q (detstd.py), degree 11, configuration (0,1,2,2):
+   stopped after about 20 minutes of CPU time without result. The entry of Table 11 therefore has status M+P.
+2. Singular std over Q (singcheck.py), degree 11, configurations (0,0,1,3) and (0,1,0,3):
+   no result within the 3000 s limit. Status M.
+3. Singular modStd(I,1) (modstd.py), degree 13, configuration (0,2,2,2):
+   no result within the 1800 s limit; the remaining inconsistent configurations of degree 13 were not attempted.
+   Status M.
+Results marked M in Table 11 rest on msolve's multimodular computations only, as stated in Proposition 9.2.
+
+Second revision (2026-11-23):
+4. Singular lift over Q (nullcert_min13.py: Nullstellensatz certificate from a subsystem selected with msolve
+   over F_65521), degree 13, configuration (0,2,2,2): no result within 20 minutes per candidate subsystem.
+5. Macaulay2 1.22, Groebner basis over QQ (m2_only.py), degree 13, configuration (0,2,2,2): no result within
+   25 minutes.
+6. Singular lift over Q for the consistent system (1,2,2,1) of degree 11: killed when it exceeded the 8 GB of
+   memory of the machine. Resolved in the third revision: the certificate is computed in two stages
+   (chaincert_gen.py, about 13 s) and checked independently (chaincert_verify.py, about 8 s).
+
+Third revision (2026-11-23):
+7. Two-stage Singular std over Q (first the equations without axis unknowns, then all equations), degree 13,
+   configurations (0,2,2,2) and (1,2,2,2): the first stage did not finish within 20 minutes over Q, although
+   both stages take about two seconds modulo 32003. For (1,1,1,3) the first stage did not finish within
+   2 minutes even modulo 32003. These systems keep the status M.

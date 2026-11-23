@@ -1,0 +1,433 @@
+{
+ "degree11": [
+  {
+   "name": "this work (PI)",
+   "degree": 11,
+   "N": 28,
+   "min_w": 0.07257218052648613,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.9621707516081758,
+   "moment_error": 5.271098971615262e-82,
+   "L": 4.310861403957092e-09,
+   "err_exp": 6.239354237644572e-10,
+   "err_pole": 0.013421643826239097,
+   "err_sqrt": 0.0035486905834720673,
+   "err_kink": 0.0015467559558891544
+  },
+  {
+   "name": "Witherden-Vincent (PI)",
+   "degree": 11,
+   "N": 28,
+   "min_w": 0.04407456911498309,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.9516303887840335,
+   "moment_error": 4.8e-38,
+   "L": 2.105142689488184e-09,
+   "err_exp": 1.6038716876770519e-09,
+   "err_pole": 0.026302722658888566,
+   "err_sqrt": 0.007904474839031684,
+   "err_kink": 0.0014556967280187326
+  },
+  {
+   "name": "Diallo-Worku (PI, u=E+1)",
+   "degree": 11,
+   "N": 28,
+   "min_w": 0.03773621979733609,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.9622050890429014,
+   "moment_error": 8.786041712154381e-76,
+   "L": 4.0753964744023185e-09,
+   "err_exp": 2.1772379348546973e-09,
+   "err_pole": 0.006550963633541996,
+   "err_sqrt": 0.0035026020332546916,
+   "err_kink": 0.0005962217483752269
+  },
+  {
+   "name": "25 nodes, interior, negative weight",
+   "degree": 11,
+   "N": 25,
+   "min_w": -5.182290427634317,
+   "sum_abs_w": 14.364580855268635,
+   "exterior_nodes": 0,
+   "max_coord": 0.9622382850658482,
+   "moment_error": 1.0542197943230523e-81,
+   "L": 4.4599429711408e-09,
+   "err_exp": 2.0017424109246563e-09,
+   "err_pole": 0.014773894710447802,
+   "err_sqrt": 0.0034830537817412224,
+   "err_kink": 0.011632054912517417
+  },
+  {
+   "name": "25 nodes, positive, exterior node",
+   "degree": 11,
+   "N": 25,
+   "min_w": 0.027756165564204318,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 4,
+   "max_coord": 1.0444029154098131,
+   "moment_error": 2.1084395886461046e-81,
+   "L": 3.4904360326971002e-09,
+   "err_exp": 2.8178241569481325e-09,
+   "err_pole": 0.11439880427870096,
+   "err_sqrt": null,
+   "err_kink": 0.002697023640658857
+  },
+  {
+   "name": "tensor Gauss-Legendre 6x6",
+   "degree": 11,
+   "N": 36,
+   "min_w": 0.0293520816889804,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.932469514203152,
+   "moment_error": 2.9518154241045465e-80,
+   "L": 6.1634755304081005e-12,
+   "err_exp": 7.372955265616732e-12,
+   "err_pole": 0.03561724574624109,
+   "err_sqrt": 0.009646738688973165,
+   "err_kink": 0.0006378438575061085
+  },
+  {
+   "name": "Tchakaloff compression of GL 24x24",
+   "degree": 11,
+   "N": 78,
+   "min_w": 6.157081672452706e-05,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.9951872199970213,
+   "moment_error": 1.0542197943230523e-81,
+   "L": 1.9854474673883246e-09,
+   "err_exp": 1.6586956176130339e-09,
+   "err_pole": 0.008439677165219437,
+   "err_sqrt": 0.003421255608035364,
+   "err_kink": 0.0014877048912146583
+  }
+ ],
+ "tchakaloff_nnls_residual": 0.0,
+ "same_N": [
+  {
+   "name": "this work",
+   "degree": 15,
+   "N": 48,
+   "min_w": 0.026697149851231547,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.9758689560728899,
+   "moment_error": 2.1084395886461046e-81,
+   "L": 9.02638779896647e-14,
+   "err_exp": 3.07794349746217e-15,
+   "err_pole": 0.002307162138043392,
+   "err_sqrt": 0.002240983102159957
+  },
+  {
+   "name": "Diallo-Worku",
+   "degree": 15,
+   "N": 48,
+   "min_w": 0.0269215813579488,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.9899843916411671,
+   "moment_error": 3.68114955740438e-74,
+   "L": 6.867316946288614e-14,
+   "err_exp": 1.505631629327485e-14,
+   "err_pole": 0.0001979238014353757,
+   "err_sqrt": 0.000125801727907195
+  },
+  {
+   "name": "Witherden-Vincent",
+   "degree": 15,
+   "N": 48,
+   "min_w": 0.0059337464858392214,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.980504843724532,
+   "moment_error": 1.72e-38,
+   "L": 3.391524632952319e-14,
+   "err_exp": 4.016685025141038e-15,
+   "err_pole": 0.0026720776212254033,
+   "err_sqrt": 0.0031471809470624283
+  },
+  {
+   "name": "this work",
+   "degree": 19,
+   "N": 72,
+   "min_w": 0.007464934086533696,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.9927180859073872,
+   "moment_error": 1.0542197943230523e-81,
+   "L": 5.838361473525099e-19,
+   "err_exp": 2.718004908533386e-19,
+   "err_pole": 0.0002457820689372256,
+   "err_sqrt": 0.0009024787810912812
+  },
+  {
+   "name": "Diallo-Worku",
+   "degree": 19,
+   "N": 72,
+   "min_w": 0.012861585535061388,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.985662049662613,
+   "moment_error": 7.81587222648322e-76,
+   "L": 7.229248372515129e-19,
+   "err_exp": 3.962166041119524e-20,
+   "err_pole": 3.139994884211881e-05,
+   "err_sqrt": 0.0007548431689881461
+  },
+  {
+   "name": "Witherden-Vincent",
+   "degree": 19,
+   "N": 72,
+   "min_w": 0.0016177151779117609,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.9921654058971348,
+   "moment_error": 3.88e-38,
+   "L": 1.3069537214147637e-19,
+   "err_exp": 1.3315084376424287e-19,
+   "err_pole": 2.4046809263074047e-05,
+   "err_sqrt": 0.0008664308808844082
+  },
+  {
+   "name": "this work",
+   "degree": 21,
+   "N": 85,
+   "min_w": 0.00837706671418053,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.9906029748958213,
+   "moment_error": 2.635549485807631e-82,
+   "L": 6.453009666497722e-22,
+   "err_exp": 6.698780238594135e-22,
+   "err_pole": 5.500431885806231e-06,
+   "err_sqrt": 0.0003713042840716562
+  },
+  {
+   "name": "Diallo-Worku",
+   "degree": 21,
+   "N": 85,
+   "min_w": 0.008767360684371079,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.9913474445605283,
+   "moment_error": 7.218151933290551e-70,
+   "L": 3.031763745312071e-22,
+   "err_exp": 3.1511718048651764e-22,
+   "err_pole": 1.9714972401527707e-06,
+   "err_sqrt": 0.00044736090145050924
+  },
+  {
+   "name": "Witherden-Vincent",
+   "degree": 21,
+   "N": 85,
+   "min_w": 0.007528482130401646,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.9904554675295242,
+   "moment_error": 1.44e-38,
+   "L": 7.492167416434643e-22,
+   "err_exp": 7.778008350062828e-22,
+   "err_pole": 4.166913746693509e-05,
+   "err_sqrt": 0.000609435602834194
+  },
+  {
+   "name": "this work",
+   "degree": 23,
+   "N": 101,
+   "min_w": 0.0019793626888519457,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.9901778962274044,
+   "moment_error": 2.1084395886461046e-81,
+   "L": 2.0667932041187377e-24,
+   "err_exp": 1.6852104955890837e-24,
+   "err_pole": 5.753020606068971e-05,
+   "err_sqrt": 0.0007755921246308792
+  },
+  {
+   "name": "Diallo-Worku",
+   "degree": 23,
+   "N": 101,
+   "min_w": 0.003238449012753927,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.995108707876658,
+   "moment_error": 3.434395077153867e-76,
+   "L": 1.763818607880475e-24,
+   "err_exp": 1.6931652961910274e-24,
+   "err_pole": 9.9403242102315e-06,
+   "err_sqrt": 0.0003962254393265825
+  }
+ ],
+ "precision": [
+  {
+   "name": "this work (110-digit centre)",
+   "degree": 11,
+   "rel_err_poly": 1.2851441302223877e-81,
+   "moment_error": 5.271098971615262e-82
+  },
+  {
+   "name": "Diallo-Worku hp file",
+   "degree": 11,
+   "rel_err_poly": 1.1424802803264003e-76,
+   "moment_error": 8.786041712154381e-76
+  },
+  {
+   "name": "Diallo-Worku double file",
+   "degree": 11,
+   "rel_err_poly": 6.022358678197478e-17,
+   "moment_error": 3.2e-16
+  },
+  {
+   "name": "Witherden-Vincent file",
+   "degree": 11,
+   "rel_err_poly": 3.5142759102470374e-40,
+   "moment_error": 4.8e-38
+  },
+  {
+   "name": "this work (110-digit centre)",
+   "degree": 21,
+   "rel_err_poly": 4.1674636180340705e-81,
+   "moment_error": 2.635549485807631e-82
+  },
+  {
+   "name": "Diallo-Worku hp file",
+   "degree": 21,
+   "rel_err_poly": 1.9517047044384013e-69,
+   "moment_error": 7.218151933290551e-70
+  },
+  {
+   "name": "Diallo-Worku double file",
+   "degree": 21,
+   "rel_err_poly": 2.0346446679509884e-15,
+   "moment_error": 4.244184614711245e-16
+  },
+  {
+   "name": "Witherden-Vincent file",
+   "degree": 21,
+   "rel_err_poly": 3.349643907399636e-38,
+   "moment_error": 1.44e-38
+  }
+ ],
+ "symmetry": [
+  {
+   "name": "Radon 7 points",
+   "N": 7,
+   "err_exp21": 0.023246007838099384,
+   "err_exp12": 0.045959296090548926,
+   "difference": 0.022713288252449542
+  },
+  {
+   "name": "this work 8 points (FS)",
+   "N": 8,
+   "err_exp21": 0.03426001844057805,
+   "err_exp12": 0.03426001844057805,
+   "difference": 0.0
+  },
+  {
+   "name": "Mineur 9 points (FS)",
+   "N": 9,
+   "err_exp21": 0.03430896419637342,
+   "err_exp12": 0.03430896419637342,
+   "difference": 0.0
+  }
+ ],
+ "mineur7": [
+  {
+   "name": "Mineur 13 points",
+   "degree": 7,
+   "N": 13,
+   "min_w": 0.04938271604938271,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.9294970720978286,
+   "moment_error": 1.0542197943230523e-81,
+   "L": 5.486808480005759e-05,
+   "err_exp": 5.698529011319988e-05,
+   "err_pole": 0.01289004687506352,
+   "err_sqrt": 0.003620255016193372,
+   "err_kink": 0.010568521573289831,
+   "err_exp21": 0.0009527353256968259
+  },
+  {
+   "name": "this work 12 points",
+   "degree": 7,
+   "N": 12,
+   "min_w": 0.23743177469063023,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.9258200997725514,
+   "moment_error": 2.1084395886461046e-81,
+   "L": 4.646638627060064e-05,
+   "err_exp": 1.3154544736176737e-05,
+   "err_pole": 0.12575631435826706,
+   "err_sqrt": 0.01201142668967781,
+   "err_kink": 0.009607558427901588,
+   "err_exp21": 0.0009362841418845155
+  },
+  {
+   "name": "tensor Gauss-Legendre 4x4",
+   "degree": 7,
+   "N": 16,
+   "min_w": 0.121002993285602,
+   "sum_abs_w": 4.0,
+   "exterior_nodes": 0,
+   "max_coord": 0.8611363115940526,
+   "moment_error": 3.3735033418337674e-80,
+   "L": 1.1517834647086348e-06,
+   "err_exp": 1.38735418822138e-06,
+   "err_pole": 0.1998185074955916,
+   "err_sqrt": 0.029875964281516468,
+   "err_kink": 0.0052612108694851355,
+   "err_exp21": 0.00019221730243335373
+  }
+ ],
+ "noise": [
+  {
+   "name": "this work (PI)",
+   "sum_abs_w": 4.0,
+   "rms_noise_error": 4.598305554611262e-07,
+   "worst_case": 4e-06
+  },
+  {
+   "name": "Witherden-Vincent (PI)",
+   "sum_abs_w": 4.0,
+   "rms_noise_error": 5.176490476798911e-07,
+   "worst_case": 4e-06
+  },
+  {
+   "name": "Diallo-Worku (PI, u=E+1)",
+   "sum_abs_w": 4.0,
+   "rms_noise_error": 5.277607472375601e-07,
+   "worst_case": 4e-06
+  },
+  {
+   "name": "25 nodes, interior, negative weight",
+   "sum_abs_w": 14.364580855268635,
+   "rms_noise_error": 3.4458265582854354e-06,
+   "worst_case": 1.4364580855268633e-05
+  },
+  {
+   "name": "25 nodes, positive, exterior node",
+   "sum_abs_w": 4.0,
+   "rms_noise_error": 6.031971115825231e-07,
+   "worst_case": 4e-06
+  },
+  {
+   "name": "tensor Gauss-Legendre 6x6",
+   "sum_abs_w": 4.0,
+   "rms_noise_error": 4.0537370551581107e-07,
+   "worst_case": 4e-06
+  },
+  {
+   "name": "Tchakaloff compression of GL 24x24",
+   "sum_abs_w": 4.0,
+   "rms_noise_error": 3.801434939889793e-07,
+   "worst_case": 4e-06
+  }
+ ]
+}

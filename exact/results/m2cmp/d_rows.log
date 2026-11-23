@@ -1,0 +1,15 @@
+4 (0, 2, 1, 1) M2 basis size 17 Singular basis size 17 identical reduced bases: True Singular vdim 8 M2 seconds 1
+5 (0, 0, 3, 2) M2 basis size 17 Singular basis size 17 identical reduced bases: True Singular vdim 12 M2 seconds 5
+5 (0, 3, 0, 2) M2 basis size 17 Singular basis size 17 identical reduced bases: True Singular vdim 12 M2 seconds 1
+5 (0, 0, 2, 2) M2 basis size 1 Singular basis size 1 identical reduced bases: True Singular vdim 0 M2 seconds 1
+5 (0, 1, 1, 2) M2 basis size 1 Singular basis size 1 identical reduced bases: True Singular vdim 0 M2 seconds 3
+5 (0, 2, 0, 2) M2 basis size 1 Singular basis size 1 identical reduced bases: True Singular vdim 0 M2 seconds 1
+5 (0, 1, 3, 1) M2 basis size 1 Singular basis size 1 identical reduced bases: True Singular vdim 0 M2 seconds 1
+5 (0, 2, 2, 1) M2 basis size 1 Singular basis size 1 identical reduced bases: True Singular vdim 0 M2 seconds 3
+5 (0, 3, 1, 1) M2 basis size 1 Singular basis size 1 identical reduced bases: True Singular vdim 0 M2 seconds 1
+5 (1, 0, 0, 3) M2 basis size 1 Singular basis size 1 identical reduced bases: True Singular vdim 0 M2 seconds 2
+5 (1, 0, 2, 2) M2 basis size 1 Singular basis size 1 identical reduced bases: True Singular vdim 0 M2 seconds 1
+5 (1, 1, 1, 2) M2 basis size 1 Singular basis size 1 identical reduced bases: True Singular vdim 0 M2 seconds 4
+5 (1, 2, 0, 2) M2 basis size 1 Singular basis size 1 identical reduced bases: True Singular vdim 0 M2 seconds 1
+5 (1, 1, 3, 1) M2 basis size 1 Singular basis size 1 identical reduced bases: True Singular vdim 0 M2 seconds 2
+5 (1, 3, 1, 1) M2 basis size 1 Singular basis size 1 identical reduced bases: True Singular vdim 0 M2 seconds 1

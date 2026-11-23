@@ -1,0 +1,2 @@
+k=10 N=85 cfg=(1, 2, 5, 7) ok=True res=3.5e-15 info=8 done=25 t=9s
+RESULT 10 85 (1, 2, 5, 7)
