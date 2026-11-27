@@ -1,0 +1,26 @@
+Cools-Haegemans: N = 34
+  min w      = -5.74e-5
+  sum |w|    = 4.00023
+  max |x_i|  = 1.34
+  max monomial error, degree <= 13: 2.62e-20
+  error on x^14 y^0: 3.35e-5
+  error on x^0 y^14: -0.000996
+  g1: 1.78e-11
+  g2: 0.00131
+  g3: undefined (node outside the square)
+  g4: 0.000943
+  exp(2x+y): 4.63e-9
+  exp(x+2y): 1.58e-9
+this work: N = 37
+  min w      = 0.0101
+  sum |w|    = 4.0
+  max |x_i|  = 0.9688
+  max monomial error, degree <= 13: 1.89e-20
+  error on x^14 y^0: -0.000185
+  error on x^0 y^14: -0.000185
+  g1: 1.92e-11
+  g2: 0.00927
+  g3: 0.00502
+  g4: 0.00157
+  exp(2x+y): 2.74e-9
+  exp(x+2y): 2.74e-9

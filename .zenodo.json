@@ -11,6 +11,6 @@
   ],
   "keywords": ["cubature", "fully symmetric formulas", "Gröbner bases", "interval arithmetic", "Krawczyk test", "certified computation"],
   "license": "cc-by-4.0",
-  "version": "4.0.0",
+  "version": "4.1.0",
   "language": "eng"
 }

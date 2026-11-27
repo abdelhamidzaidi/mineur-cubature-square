@@ -2,7 +2,7 @@
 
 Abdelhamid Taieb Zaidi, *Mineur's method revisited: exact cubature formulas on the square and certified formulas through degree 23*.
 
-Version 4 (third revision, November 2026). The SHA-256 checksum of every file is listed in `MANIFEST.sha256`; check it with `sha256sum -c MANIFEST.sha256`.
+Version 4.1 (November 2026). Compared with version 4.0.0, it adds the degree-13 comparison with the formula of Cools and Haegemans (`computations/compare_degree13.py`); no other file changes except this README, the metadata files and the manifest. The SHA-256 checksum of every file is listed in `MANIFEST.sha256`; check it with `sha256sum -c MANIFEST.sha256`.
 
 ## One-command verification
 
@@ -127,7 +127,9 @@ Paths relative to `exact/results/`. Checkers are run from that directory as `pyt
 
 `accuracy.py`, `ratio_summary.py`, `plot_accuracy.py`, `gen_accuracy_table.py` (accuracy tests, 40 digits); `error_constants.py` (L(Q) and the constants of the explicit bound, 40 digits); `compare_published.py`, `gen_compare_table.py` (comparison with the formulas of Witherden–Vincent and Diallo–Worku; their data are not redistributed, see the script header for the repositories). Run from this directory.
 
-`compare_methods.py`, `gen_compare_methods_tables.py` (Section 11.4: comparison of constructions on selected integrands in 80-digit arithmetic: this work, Witherden-Vincent, Diallo-Worku, the 25-node formulas of degree 11, tensor Gauss-Legendre, a Tchakaloff-compressed rule, Radon's and Mineur's formulas; writes `results/compare_methods.json` and Tables 18-20). Usage: `python3 computations/compare_methods.py <Diallo-Worku published-results/sqr dir> <PyFR quadrules/quad dir>`.
+`compare_methods.py`, `gen_compare_methods_tables.py` (Section 11.4: comparison of constructions on selected integrands in 80-digit arithmetic: this work, Witherden-Vincent, Diallo-Worku, the 25-node formulas of degree 11, tensor Gauss-Legendre, a Tchakaloff-compressed rule, Radon's and Mineur's formulas; writes `results/compare_methods.json` and Tables 18, 19 and 21). Usage: `python3 computations/compare_methods.py <Diallo-Worku published-results/sqr dir> <PyFR quadrules/quad dir>`.
+
+`compare_degree13.py` (Section 11.4, Table 20: the axis-symmetric 34-node formula of degree 13 of Cools and Haegemans, Numerical Integration III (1988), Table 5, also Report TW 97, K.U.Leuven (1987), against the certified 37-node formula of this work, in 80-digit arithmetic; output in `results/compare_degree13_output.txt`). Usage: `python3 computations/compare_degree13.py`.
 
 ## exploration/ (Section 8.1, Section 11.2)
 
