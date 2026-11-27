@@ -2,7 +2,7 @@
 
 Abdelhamid Taieb Zaidi, *Mineur's method revisited: exact cubature formulas on the square and certified formulas through degree 23*.
 
-Version 4.1 (November 2026). Compared with version 4.0.0, it adds the degree-13 comparison with the formula of Cools and Haegemans (`computations/compare_degree13.py`); no other file changes except this README, the metadata files and the manifest. The SHA-256 checksum of every file is listed in `MANIFEST.sha256`; check it with `sha256sum -c MANIFEST.sha256`.
+Version 1.1.0 (November 2026). Compared with release v1.0.0, it adds the degree-13 comparison with the formula of Cools and Haegemans (`computations/compare_degree13.py`); no other file changes except this README, the metadata files and the manifest. The SHA-256 checksum of every file is listed in `MANIFEST.sha256`; check it with `sha256sum -c MANIFEST.sha256`.
 
 ## One-command verification
 
