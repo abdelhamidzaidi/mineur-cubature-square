@@ -1,32 +1,12 @@
-# step 28: certified classification of the real solutions k=6 cfg=0,2,3,2
-# command: python3 ../classify_certified.py 6 0,2,3,2 run_k6_0232.ms.par
-(0, 2, 3, 2) real solutions: 72 Counter({(True, True, False): 24, (False, True, True): 24, (False, False, True): 24})
-   non-PI: ['A10>1 (node outside the closed square)', 'A21>1 (node outside the closed square)']
-   non-PI: ['A11>1 (node outside the closed square)', 'A21>1 (node outside the closed square)']
-   non-PI: ['A10>1 (node outside the closed square)', 'A20>1 (node outside the closed square)']
-   non-PI: ['A11>1 (node outside the closed square)', 'A20>1 (node outside the closed square)']
-   non-PI: ['A10>1 (node outside the closed square)', 'A22>1 (node outside the closed square)']
-   non-PI: ['A11>1 (node outside the closed square)', 'A22>1 (node outside the closed square)']
-   non-PI: ['A10>1 (node outside the closed square)', 'A20>1 (node outside the closed square)']
-   non-PI: ['A11>1 (node outside the closed square)', 'A20>1 (node outside the closed square)']
-   non-PI: ['A10>1 (node outside the closed square)', 'A22>1 (node outside the closed square)']
-   non-PI: ['A11>1 (node outside the closed square)', 'A22>1 (node outside the closed square)']
-   non-PI: ['A10>1 (node outside the closed square)', 'A21>1 (node outside the closed square)']
-   non-PI: ['A11>1 (node outside the closed square)', 'A21>1 (node outside the closed square)']
-   non-PI: ['A10>1 (node outside the closed square)', 'A21>1 (node outside the closed square)']
-   non-PI: ['A11>1 (node outside the closed square)', 'A21>1 (node outside the closed square)']
-   non-PI: ['A10>1 (node outside the closed square)', 'A20>1 (node outside the closed square)']
-   non-PI: ['A11>1 (node outside the closed square)', 'A20>1 (node outside the closed square)']
-   non-PI: ['A10>1 (node outside the closed square)', 'A22>1 (node outside the closed square)']
-   non-PI: ['A11>1 (node outside the closed square)', 'A22>1 (node outside the closed square)']
-   non-PI: ['A10>1 (node outside the closed square)', 'A20>1 (node outside the closed square)']
-   non-PI: ['A11>1 (node outside the closed square)', 'A20>1 (node outside the closed square)']
-   non-PI: ['A10>1 (node outside the closed square)', 'A22>1 (node outside the closed square)']
-   non-PI: ['A11>1 (node outside the closed square)', 'A22>1 (node outside the closed square)']
-   non-PI: ['A10>1 (node outside the closed square)', 'A21>1 (node outside the closed square)']
-   non-PI: ['A11>1 (node outside the closed square)', 'A21>1 (node outside the closed square)']
+# step 28: parametrization check (f squarefree, gcd(f,g)=1, sound, separating form recovered) k=6 cfg=0,2,3,2
+# command: python3 ../param_check_hom.py 6 0,2,3,2 run_k6_0232.ms.par
+{"D": 192, "squarefree": true, "g_coprime_to_f": true, "sound": true, "separating_form_recovered": true, "separating_sign": -1, "separating_form_support": ["W10", "A10", "W11", "A11", "W20", "A20", "W21", "A21", "W22", "A22", "W30", "S30", "P30", "W31", "S31", "P31"], "degenerate_solutions_any_criterion": 0, "degeneracies": {"W10=0": 0, "A10=0": 0, "W11=0": 0, "A11=0": 0, "W20=0": 0, "A20=0": 0, "W21=0": 0, "A21=0": 0, "W22=0": 0, "A22=0": 0, "W30=0": 0, "S30^2-4P30=0": 0, "P30=0": 0, "W31=0": 0, "S31^2-4P31=0": 0, "P31=0": 0, "A10=A11": 0, "A20=A21": 0, "A20=A22": 0, "A21=A22": 0, "S30=S31 and P30=P31": 0}}
 REQUIRED CONDITIONS:
-  every real solution classified (no undecided sign or comparison) = True
+  f squarefree = True
+  gcd(f, g) = 1 = True
+  sound (every generator vanishes on the parametrization) = True
+  separating linear form recovered, l(x(t)) = t mod f (distinct roots give distinct solutions) = True
+  no degenerate solution = True
 VERDICT: PASS
 # exit status: 0
-# wall time: 32 s
+# wall time: 100 s

@@ -1,7 +1,10 @@
 """Certified classification of the real solutions of a zero-dimensional moment system (Theorem 9.1).
 All roots of the eliminating polynomial f are isolated with Arb (python-flint, rigorous ball arithmetic;
 real roots are certified real); every unknown is evaluated as a ball through the exact parametrization.
-For each real solution with real nodes the script reports certified intervals and which PI condition fails."""
+For each real solution with real nodes the script reports certified intervals and which PI condition fails.
+Real solutions correspond exactly to real roots of f: t = l(x) for the rational separating form l, checked by
+param_check_hom.py, so a real solution gives a real t, and a real t gives a real solution through the
+parametrization. All deg f roots must be isolated as simple roots, and any undecided sign fails the check."""
 import sys, json, flint
 from minpolys import load
 from mksys import build
@@ -31,9 +34,7 @@ def run(k, cfg, parfile):
             else:
                 val[n] = x                    # the separating variable itself
         out.append(val)
-        continue
-        out.append(val)
-    return vs, out
+    return vs, out, len(roots), len(f) - 1
 def classify(vs, val):
     notes = []; realnodes = True; pos = True; inside = True
     for n in vs:
@@ -56,7 +57,7 @@ def classify(vs, val):
     return realnodes, pos, inside, notes
 if __name__ == "__main__":
     k = int(sys.argv[1]); cfg = tuple(int(c) for c in sys.argv[2].split(',')); pf = sys.argv[3]
-    vs, sols = run(k, cfg, pf)
+    vs, sols, nroots, degf = run(k, cfg, pf)
     res = []
     for s in sols:
         rn, p, ins, notes = classify(vs, s)
@@ -68,4 +69,5 @@ if __name__ == "__main__":
         if r['real_nodes'] and not (r['positive'] and r['interior']): print('   non-PI:', r['notes'])
         if any('undecided' in n for n in r['notes']): print('   UNDECIDED', r['notes'])
     from verdict import conclude
-    conclude([('every real solution classified (no undecided sign or comparison)', not any(any('undecided' in n for n in r['notes']) for r in res))])
+    conclude([('all deg f roots isolated and simple (real roots certified real; a non-real root gives a non-real solution, since t = l(x) with l real)', nroots == degf),
+              ('every real solution classified (no undecided sign or comparison)', not any(any('undecided' in n for n in r['notes']) for r in res))])

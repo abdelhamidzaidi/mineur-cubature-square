@@ -1,8 +1,14 @@
-# step 60: Macaulay2 and Singular return the same reduced Groebner basis, k=4 cfg=1,1,1,1
-# command: python3 ../m2_crosscheck.py 4 1,1,1,1
-4 (1, 1, 1, 1) M2 basis size 1 Singular basis size 1 identical reduced bases: True Singular vdim 0 M2 seconds 1
+# step 60: Groebner-basis certificate k=5 cfg=0,3,0,2, expect vdim 12 (independent check, FLINT)
+# command: python3 ../nullcert_verify.py 5 0,3,0,2 nullcert/cert_k5_0302.txt 12
+{'config': (0, 3, 0, 2), 'degree': 11, 'generators': 12, 'same_system': True, 'cofactors_ok': True, 'inconsistent': False, 'F_in_ideal_of_G': True, 'groebner_basis': True, 'zero_dimensional': True, 'vdim': 12}
 REQUIRED CONDITIONS:
-  Macaulay2 and Singular return the same reduced Groebner basis = True
+  same_system (F rebuilt from the configuration) = True
+  cofactors_ok (G_j = sum_i T_ij F_i for every j) = True
+  consistent (G != {1}) = True
+  F_in_ideal_of_G (every F_i reduces to 0) = True
+  groebner_basis (Buchberger criterion) = True
+  zero_dimensional = True
+  vdim == 12 = True
 VERDICT: PASS
 # exit status: 0
-# wall time: 1 s
+# wall time: 4 s

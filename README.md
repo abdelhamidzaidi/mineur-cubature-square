@@ -8,7 +8,10 @@ Version 1.2.0 (December 2026), prepared for the revised manuscript. Compared wit
 * `exact/nullcert_verify.py` requires `same_system` (the stored equations are the moment equations rebuilt from the configuration) and `cofactors_ok` (every cofactor identity holds) for every certificate, and in addition either `inconsistent`, or the reduction of the inputs to 0, Buchberger's criterion, zero-dimensionality and the expected `vdim`, given on the command line;
 * `verify_all.sh` accepts a check only if the program exits with status 0, prints `VERDICT: PASS`, prints no required condition with the value `False`, and prints the expected strings listed for that check (for every algebraic certificate these include `'same_system': True` and `'cofactors_ok': True`); in v1.1.0 it looked only for one expected string in the output;
 * new negative control `exact/tamper_nullcert.py`: the algebraic checker must reject an altered cofactor, an altered system and a certificate presented for another configuration;
-* new `exact/certificate_stats.py` (sizes, degrees, digits and checking times of the Nullstellensatz certificates, Table A2 in Appendix F of the paper) and `computations/accuracy_recheck80.py` (80-digit check of the accuracy tests, Section 11.3);
+* `exact/param_check_hom.py` also checks that the separating linear form is recovered, l(x(t)) = t in Q[t]/(f), so that distinct roots of f give distinct solutions; `classify_certified.py` and `degen_balls.py` require that all deg f roots be isolated as simple roots;
+* `./verify_all.sh --selftest` tests the runner itself: eight synthetic checker outputs (one valid, seven invalid: no verdict, a condition False, nonzero exit status, a missing expected string, contradictory verdicts, an inexact verdict line, a crash) and a run with one failed step, which must end with exit status 1; the self-test is the first step of every run, and removing any one rule of the runner makes it fail;
+* the full mode deletes every regenerated certificate before regenerating it, so that a file left by an earlier run is never checked;
+* new `exact/certificate_stats.py` (sizes, degrees, digits and checking times of the Nullstellensatz certificates, Table A2 in Appendix F of the paper) and `computations/accuracy80.py` (complete repeat of the accuracy study in 80-digit arithmetic, all six integrands, Gauss-Legendre rules recomputed with 90 digits, FS rules from the 110-digit certified centres; outputs `results/accuracy_data_80.csv` and `results/accuracy_compare_40_80.csv`);
 * Figure 3 (`computations/plot_accuracy.py`) now has a separate error scale in each panel;
 * complete runs of `./verify_all.sh` and `./verify_all.sh --full`, with one log file per check in `results/logs/`.
 
@@ -16,11 +19,14 @@ The certificate files and all data files are unchanged from v1.1.0. The SHA-256 
 
 ## One-command verification
 
-    ./verify_all.sh           # Python only, about 6 minutes on two cores
-    ./verify_all.sh --full    # about 20 minutes; adds the Groebner-basis certificates of four consistent systems marked D
-                              # (regenerated with Singular, up to about 1.3 GB of text, then checked independently),
-                              # the Macaulay2/Singular comparison of reduced bases for every system marked D,
-                              # and Singular's deterministic std for every system marked D
+    ./verify_all.sh            # Python only, about 6 minutes on two cores
+    ./verify_all.sh --full     # about 20 minutes; adds the Groebner-basis certificates of four consistent systems marked D
+                               # (regenerated with Singular, up to about 1.3 GB of text, then checked independently),
+                               # the Macaulay2/Singular comparison of reduced bases for every system marked D,
+                               # and Singular's deterministic std for every system marked D
+    ./verify_all.sh --selftest # tests the runner itself (also the first step of every run)
+
+Scope of the two modes. The default mode checks every stored certificate: the 13 Nullstellensatz certificates, the two-stage certificate of (1,2,2,1), the 12 Krawczyk certificates, and all parametrizations, classifications and explicit formulas. The Groebner-basis certificates (cofactor matrices) of the four consistent systems (0,1,2,1), (0,2,1,1) (degree 9) and (0,0,3,2), (0,3,0,2) (degree 11) are 29 MB to 646 MB and are not stored. **The full mode is required for the complete certification of these four systems**, two of which, (0,1,2,1) and (0,2,1,1), enter Theorem 9.1.
 
 The script runs every check that supports a rigorous statement of the paper, prints `PASS` or `FAIL` for each with its running time, writes the command, the complete output, the exit status and the time of each check to `results/logs/step_NNN.log`, and ends with `ALL CHECKS PASSED` or the number of failures.
 
@@ -88,7 +94,7 @@ The scripts are in `exact/`; all inputs and outputs are in `exact/results/`. Run
 | `runall.py`, `analyze.py`, `parsereal.py` | msolve runs: inconsistency (`[-1]`), rational parametrization (`.ms.par`), real solutions (`.ms.out`, `.ms.real`) | M |
 | `singcheck.py` | Singular `std` over Q: dimension and vdim, or the basis {1} | D |
 | `detstd.py`, `modstd.py` | Singular `slimgb` over Q and `modStd`; see `results/attempts_not_completed.txt` | D, M2 |
-| `param_check_hom.py` | exact checks of a parametrization x_i = -p_i(t)/(c_i f'(t)) with FLINT: f squarefree; for every equation e of degree d, f'(t)^d e(x(t)) = 0 in Q[t]/(f); number of degenerate solutions = deg gcd(f, f'^d e(x(t))) for each degeneracy expression e; writes `*.check_hom.json` | P |
+| `param_check_hom.py` | exact checks of a parametrization x_i = -p_i(t)/(c_i f'(t)) with FLINT: f squarefree; the separating linear form is recovered, s*l(x(t)) - t = 0 in Q[t]/(f) with s = 1 or -1 (msolve's sign convention), checked after multiplication by f'(t), so that distinct roots give distinct solutions; for every equation e of degree d, f'(t)^d e(x(t)) = 0 in Q[t]/(f); number of degenerate solutions = deg gcd(f, f'^d e(x(t))) for each degeneracy expression e; writes `*.check_hom.json` | P |
 | `classify_certified.py` | isolates all roots of f with Arb, encloses every unknown, decides real nodes, signs of the weights, position of the nodes; writes `*.certified_real.json` | P |
 | `degen_balls.py` | second, independent proof of nondegeneracy: every degeneracy expression excludes 0 on the ball of every complex root; writes `*.degen_balls.json` | P |
 | `check_counts.py` | recomputes the formula counts of Table 11 from the certified classifications, dividing by n1!n2!n3! | P |
@@ -99,7 +105,7 @@ The scripts are in `exact/`; all inputs and outputs are in `exact/results/`. Run
 | `verdict.py` | common ending of every checker: prints the required conditions and the verdict, sets the exit status | |
 | `gb_check.py` | independent check of a stored reduced Groebner basis: inputs reduce to 0, Buchberger's criterion, vdim; used for (1,2,2,1) | D |
 | `chaincert_gen.py` | two-stage cofactor certificate of (1,2,2,1) with Singular over Q (about 13 s): the reduced basis GJ of the six equations without axis unknowns as combinations of these equations, then the reduced basis G of I_c as combinations of GJ and the six other equations; writes `nullcert/chain_k5_1221.txt` (62 MB). The direct cofactor matrix needs more than 8 GB of memory | D |
-| `chaincert_verify.py` | independent checker (FLINT, no Singular) of the two-stage certificate: both sets of identities by expansion, and equality of G with `m2cmp/sg_k5_1221.txt`; with `gb_check.py` this proves I_c = <G> and vdim 8 | D |
+| `chaincert_verify.py` | independent checker (FLINT, no Singular) of the two-stage certificate: both sets of identities by expansion, and equality of G with `m2cmp/sg_k5_1221.txt`; with `gb_check.py` this proves I_c = <G> and vdim 8. Required conditions, as printed: `GJ_in_J` (stage 1: every generator of the intermediate basis G_J is a combination, with the stored cofactors, of the subset J of the moment equations rebuilt from the configuration), `G_in_ideal_of_GJ_and_R` (stage 2: every element of G is a combination of G_J and the remaining equations R), `G_equals_reference_basis`, and `G_in_I` | D |
 | `m2_crosscheck.py`, `m2_only.py` | second deterministic engine: Macaulay2 computes the reduced Groebner basis over QQ, which is compared exactly (FLINT, monic normalization) with Singular's; the reduced basis is unique, so the two must coincide | D |
 | `galois_data.py` | data of Theorem 9.5 and Appendix B: characteristic polynomial = chi^4, irreducibility, discriminant and its factorization, chi mod 17, Arb roots of chi, and matching of each certified box with a root and a parametrized solution | exact |
 | `summary.py`, `gen_tab_exact.py`, `gen_tab_nonpi.py` | Tables 11 and 12 (verification levels in `results/verification.json`) | |
@@ -152,7 +158,7 @@ Paths relative to `exact/results/`. Checkers are run from that directory as `pyt
 
 `compare_methods.py`, `gen_compare_methods_tables.py` (Section 11.4: comparison of constructions on selected integrands in 80-digit arithmetic: this work, Witherden-Vincent, Diallo-Worku, the 25-node formulas of degree 11, tensor Gauss-Legendre, a Tchakaloff-compressed rule, Radon's and Mineur's formulas; writes `results/compare_methods.json` and Tables 18, 19 and 21). Usage: `python3 computations/compare_methods.py <Diallo-Worku published-results/sqr dir> <PyFR quadrules/quad dir>`.
 
-`accuracy_recheck80.py` (Section 8.3 and 11.3: errors of all formulas for f1, f2, f6 recomputed in 80-digit arithmetic and compared with the 40-digit values; output `results/accuracy_recheck80.txt`; largest relative change 7.3e-4, at the smallest error 1.8e-37).
+`accuracy80.py` (Sections 8.3 and 11.3: complete repeat of the accuracy study in 80-digit arithmetic, all six integrands and all 26 formulas; Gauss-Legendre nodes and weights recomputed with 90 digits; FS formulas from the 110-digit certified centres; reference values with 90 digits, closed forms for f1, f2, f4, f6 and two independent quadratures for f3 and f5; outputs `results/accuracy_data_80.csv` and `results/accuracy_compare_40_80.csv`. Result: the smallest error, 1.79e-37 (14x14 Gauss-Legendre, f1), changes by 0.07%; every other error by less than 7e-7 relatively, the rounding of the 7-digit values of `accuracy_data.csv`).
 
 `compare_degree13.py` (Section 11.4, Table 20: the axis-symmetric 34-node formula of degree 13 of Cools and Haegemans, Numerical Integration III (1988), Table 5, also Report TW 97, K.U.Leuven (1987), against the certified 37-node formula of this work, in 80-digit arithmetic; output in `results/compare_degree13_output.txt`). Usage: `python3 computations/compare_degree13.py`.
 

@@ -40,10 +40,11 @@ def run(k, cfg, parfile):
         for name, e in E:
             nexpr += 1
             if e.contains(0): bad.append((str(z)[:40], name))
-    return dict(D=len(roots), checked=nexpr, undecided=bad)
+    return dict(D=len(roots), deg_f=len(f) - 1, checked=nexpr, undecided=bad)
 if __name__ == "__main__":
     k = int(sys.argv[1]); cfg = tuple(int(c) for c in sys.argv[2].split(',')); pf = sys.argv[3]
     r = run(k, cfg, pf); json.dump(r, open(pf + '.degen_balls.json', 'w'), indent=1)
     print(cfg, 'roots', r['D'], 'expressions checked', r['checked'], 'undecided', len(r['undecided']))
     from verdict import conclude
-    conclude([('every degeneracy expression excludes 0 at every root', len(r['undecided']) == 0 and r['checked'] > 0)])
+    conclude([('all deg f roots isolated, real and non-real, each simple', r['D'] == r['deg_f']),
+              ('every degeneracy expression excludes 0 at every root', len(r['undecided']) == 0 and r['checked'] > 0)])

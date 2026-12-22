@@ -1,12 +1,17 @@
-# step 51: Theorem 9.5: septic irreducible, factor degrees mod 17
-# command: python3 ../galois_degree11.py
-factorization over Z: (1, [(324930375*x^7 + (-1195540500)*x^6 + 1821078875*x^5 + (-1482474750)*x^4 + 692307380*x^3 + (-183939960)*x^2 + 25506556*x + (-1419144), 1)])
-discriminant factors: {2: 38, 3: 2, 5: 21, 7: 4, 11: 8, 181: 1, 18307: 1, 277785707584513357: 1, 13527502433: 1}
-mod 17 factor degrees: [2, 5]
+# step 51: certificates of the three PI formulas (0,1,2,2) and containment of the parametrized solutions
+# command: python3 ../certify_028.py
+{'A10': '[0.9221371030171004010256800 +/- 4.41e-26]', 'krawczyk': True, 'rho': '3.7345e-51', 'checks': {'positive_weights': True, 'interior': True, 'a_greater_b': True, 'distinct_generators': True}, 'margins': {'min_node_weight': '0.0210787750268', 'min_coordinate': '0.217325303753', 'max_coordinate': '0.960279700409', 'min_a_minus_b': '0.269727274681'}, 'parametrized_solution_in_box': True}
+{'A10': '[0.5106786424745517174354844 +/- 1.50e-26]', 'krawczyk': True, 'rho': '1.6951e-51', 'checks': {'positive_weights': True, 'interior': True, 'a_greater_b': True, 'distinct_generators': True}, 'margins': {'min_node_weight': '0.044074569115', 'min_coordinate': '0.273657210171', 'max_coordinate': '0.951630388784', 'min_a_minus_b': '0.136064955094'}, 'parametrized_solution_in_box': True}
+{'A10': '[0.6089634073793538133866251 +/- 2.12e-26]', 'krawczyk': True, 'rho': '1.1391e-51', 'checks': {'positive_weights': True, 'interior': True, 'a_greater_b': True, 'distinct_generators': True}, 'margins': {'min_node_weight': '0.0725721805265', 'min_coordinate': '0.229790017104', 'max_coordinate': '0.962170751608', 'min_a_minus_b': '0.0981761501166'}, 'parametrized_solution_in_box': True}
 REQUIRED CONDITIONS:
-  chi irreducible over Z (one factor of degree 7) = True
-  17 divides neither disc nor leading coefficient = True
-  factor degrees mod 17 are [2, 5] (all multiplicities 1) = True
+  all deg f roots isolated and simple = True
+  three PI formulas certified = True
+  formula A10=[0.922137103: Krawczyk inclusion = True
+  formula A10=[0.510678642: Krawczyk inclusion = True
+  formula A10=[0.608963407: Krawczyk inclusion = True
+  formula A10=[0.922137103: parametrized solution in certified box = True
+  formula A10=[0.510678642: parametrized solution in certified box = True
+  formula A10=[0.608963407: parametrized solution in certified box = True
 VERDICT: PASS
 # exit status: 0
-# wall time: 0 s
+# wall time: 1 s

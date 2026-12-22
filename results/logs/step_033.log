@@ -1,10 +1,9 @@
-# step 33: Nullstellensatz certificate 1 = sum t_i f_i, k=4 cfg=1,1,1,1 (independent check, FLINT)
-# command: python3 ../nullcert_verify.py 4 1,1,1,1 nullcert/cert_k4_1111.txt inconsistent
-{'config': (1, 1, 1, 1), 'degree': 9, 'generators': 9, 'same_system': True, 'cofactors_ok': True, 'inconsistent': True, 'certificate': '1 = sum_i T_i F_i (after division by the constant G_1)'}
+# step 33: nondegeneracy by ball arithmetic k=6 cfg=0,3,2,2
+# command: python3 ../degen_balls.py 6 0,3,2,2 run_k6_0322.ms.par
+(0, 3, 2, 2) roots 192 expressions checked 4032 undecided 0
 REQUIRED CONDITIONS:
-  same_system (F rebuilt from the configuration) = True
-  cofactors_ok (G_j = sum_i T_ij F_i for every j) = True
-  inconsistent (G = {1}) = True
+  all deg f roots isolated, real and non-real, each simple = True
+  every degeneracy expression excludes 0 at every root = True
 VERDICT: PASS
 # exit status: 0
-# wall time: 0 s
+# wall time: 35 s

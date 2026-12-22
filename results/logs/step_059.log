@@ -1,6 +1,6 @@
-# step 59: Groebner-basis certificate k=5 cfg=0,3,0,2, expect vdim 12 (independent check, FLINT)
-# command: python3 ../nullcert_verify.py 5 0,3,0,2 nullcert/cert_k5_0302.txt 12
-{'config': (0, 3, 0, 2), 'degree': 11, 'generators': 12, 'same_system': True, 'cofactors_ok': True, 'inconsistent': False, 'F_in_ideal_of_G': True, 'groebner_basis': True, 'zero_dimensional': True, 'vdim': 12}
+# step 59: Groebner-basis certificate k=5 cfg=0,0,3,2, expect vdim 12 (independent check, FLINT)
+# command: python3 ../nullcert_verify.py 5 0,0,3,2 nullcert/cert_k5_0032.txt 12
+{'config': (0, 0, 3, 2), 'degree': 11, 'generators': 12, 'same_system': True, 'cofactors_ok': True, 'inconsistent': False, 'F_in_ideal_of_G': True, 'groebner_basis': True, 'zero_dimensional': True, 'vdim': 12}
 REQUIRED CONDITIONS:
   same_system (F rebuilt from the configuration) = True
   cofactors_ok (G_j = sum_i T_ij F_i for every j) = True
@@ -11,4 +11,4 @@ REQUIRED CONDITIONS:
   vdim == 12 = True
 VERDICT: PASS
 # exit status: 0
-# wall time: 4 s
+# wall time: 27 s

@@ -1,11 +1,9 @@
-# step 24: parametrization check (f squarefree, gcd(f,g)=1, sound) k=5 cfg=1,2,2,1
-# command: python3 ../param_check_hom.py 5 1,2,2,1 sys_k5_1221.ms.par
-{"D": 8, "squarefree": true, "g_coprime_to_f": true, "sound": true, "degenerate_solutions_any_criterion": 0, "degeneracies": {"W0=0": 0, "W10=0": 0, "A10=0": 0, "W11=0": 0, "A11=0": 0, "W20=0": 0, "A20=0": 0, "W21=0": 0, "A21=0": 0, "W30=0": 0, "S30^2-4P30=0": 0, "P30=0": 0, "A10=A11": 0, "A20=A21": 0}}
+# step 24: nondegeneracy by ball arithmetic k=5 cfg=0,3,0,2
+# command: python3 ../degen_balls.py 5 0,3,0,2 sys_k5_0302.ms.par
+(0, 3, 0, 2) roots 12 expressions checked 192 undecided 0
 REQUIRED CONDITIONS:
-  f squarefree = True
-  gcd(f, g) = 1 = True
-  sound (every generator vanishes on the parametrization) = True
-  no degenerate solution = True
+  all deg f roots isolated, real and non-real, each simple = True
+  every degeneracy expression excludes 0 at every root = True
 VERDICT: PASS
 # exit status: 0
-# wall time: 0 s
+# wall time: 1 s

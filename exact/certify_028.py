@@ -5,7 +5,7 @@ import json, flint, mpmath as mp
 import certify as C
 from classify_certified import run, classify
 flint.ctx.prec = 2000
-vs, sols = run(5, (0,1,2,2), 'sys_k5_0122.ms.par')
+vs, sols, nroots, degf = run(5, (0,1,2,2), 'sys_k5_0122.ms.par')
 pis = [s for s in sols if all(classify(vs, s)[:3])]
 seen = []; out = []
 for s in pis:
@@ -37,6 +37,6 @@ for s in pis:
     json.dump(cert, open(f'certificate_degree11_0122_A10_{key}.json', 'w'), indent=1)
 json.dump(out, open('certify_028.json', 'w'), indent=1)
 from verdict import conclude
-conclude([('three PI formulas certified', len(out) == 3)]
+conclude([('all deg f roots isolated and simple', nroots == degf), ('three PI formulas certified', len(out) == 3)]
          + [(f"formula A10={r['A10'][:12]}: Krawczyk inclusion", r['krawczyk'] is True) for r in out]
          + [(f"formula A10={r['A10'][:12]}: parametrized solution in certified box", r['parametrized_solution_in_box'] is True) for r in out])

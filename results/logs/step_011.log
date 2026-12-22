@@ -1,8 +1,11 @@
-# step 11: nondegeneracy by ball arithmetic k=4 cfg=0,2,1,1
-# command: python3 ../degen_balls.py 4 0,2,1,1 sys_k4_0211.ms.par
-(0, 2, 1, 1) roots 8 expressions checked 80 undecided 0
+# step 11: certified classification of the real solutions k=4 cfg=0,2,1,1
+# command: python3 ../classify_certified.py 4 0,2,1,1 sys_k4_0211.ms.par
+(0, 2, 1, 1) real solutions: 4 Counter({(True, True, False): 2, (True, True, True): 2})
+   non-PI: ['A10>1 (node outside the closed square)']
+   non-PI: ['A11>1 (node outside the closed square)']
 REQUIRED CONDITIONS:
-  every degeneracy expression excludes 0 at every root = True
+  all deg f roots isolated and simple (real roots certified real; a non-real root gives a non-real solution, since t = l(x) with l real) = True
+  every real solution classified (no undecided sign or comparison) = True
 VERDICT: PASS
 # exit status: 0
 # wall time: 0 s

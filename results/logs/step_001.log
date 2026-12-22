@@ -1,23 +1,17 @@
-# step 1: independent Krawczyk verification of the 12 certificates
-# command: python3 verification/verify_certificates.py certificates
-mpmath 1.3.0 | outward-rounding self-test: True
-{'degree': 1, 'inclusion': True, 'rho': '0.0', 'max_half_width_K': '0.0', 'positive_weights': True, 'interior': True, 'a_greater_b': True, 'distinct_generators': True, 'centre_in_box': True, 'stored_enclosure_certified': True, 'stored_margins_valid': True, 'configuration_consistent': True}
-{'degree': 3, 'inclusion': True, 'rho': '5.136e-51', 'max_half_width_K': '2.23e-120', 'positive_weights': True, 'interior': True, 'a_greater_b': True, 'distinct_generators': True, 'centre_in_box': True, 'stored_enclosure_certified': True, 'stored_margins_valid': True, 'configuration_consistent': True}
-{'degree': 5, 'inclusion': True, 'rho': '6.122e-51', 'max_half_width_K': '1.44e-118', 'positive_weights': True, 'interior': True, 'a_greater_b': True, 'distinct_generators': True, 'centre_in_box': True, 'stored_enclosure_certified': True, 'stored_margins_valid': True, 'configuration_consistent': True}
-{'degree': 7, 'inclusion': True, 'rho': '2.729e-50', 'max_half_width_K': '9.07e-118', 'positive_weights': True, 'interior': True, 'a_greater_b': True, 'distinct_generators': True, 'centre_in_box': True, 'stored_enclosure_certified': True, 'stored_margins_valid': True, 'configuration_consistent': True}
-{'degree': 9, 'inclusion': True, 'rho': '2.485e-50', 'max_half_width_K': '7.25e-117', 'positive_weights': True, 'interior': True, 'a_greater_b': True, 'distinct_generators': True, 'centre_in_box': True, 'stored_enclosure_certified': True, 'stored_margins_valid': True, 'configuration_consistent': True}
-{'degree': 11, 'inclusion': True, 'rho': '3.201e-50', 'max_half_width_K': '3.35e-116', 'positive_weights': True, 'interior': True, 'a_greater_b': True, 'distinct_generators': True, 'centre_in_box': True, 'stored_enclosure_certified': True, 'stored_margins_valid': True, 'configuration_consistent': True}
-{'degree': 13, 'inclusion': True, 'rho': '4.913e-50', 'max_half_width_K': '6.14e-115', 'positive_weights': True, 'interior': True, 'a_greater_b': True, 'distinct_generators': True, 'centre_in_box': True, 'stored_enclosure_certified': True, 'stored_margins_valid': True, 'configuration_consistent': True}
-{'degree': 15, 'inclusion': True, 'rho': '5.782e-51', 'max_half_width_K': '1.48e-114', 'positive_weights': True, 'interior': True, 'a_greater_b': True, 'distinct_generators': True, 'centre_in_box': True, 'stored_enclosure_certified': True, 'stored_margins_valid': True, 'configuration_consistent': True}
-{'degree': 17, 'inclusion': True, 'rho': '9.993e-51', 'max_half_width_K': '6.63e-113', 'positive_weights': True, 'interior': True, 'a_greater_b': True, 'distinct_generators': True, 'centre_in_box': True, 'stored_enclosure_certified': True, 'stored_margins_valid': True, 'configuration_consistent': True}
-{'degree': 19, 'inclusion': True, 'rho': '4.82e-51', 'max_half_width_K': '2.26e-112', 'positive_weights': True, 'interior': True, 'a_greater_b': True, 'distinct_generators': True, 'centre_in_box': True, 'stored_enclosure_certified': True, 'stored_margins_valid': True, 'configuration_consistent': True}
-{'degree': 21, 'inclusion': True, 'rho': '5.674e-51', 'max_half_width_K': '2.1e-111', 'positive_weights': True, 'interior': True, 'a_greater_b': True, 'distinct_generators': True, 'centre_in_box': True, 'stored_enclosure_certified': True, 'stored_margins_valid': True, 'configuration_consistent': True}
-{'degree': 23, 'inclusion': True, 'rho': '8.784e-51', 'max_half_width_K': '5.64e-111', 'positive_weights': True, 'interior': True, 'a_greater_b': True, 'distinct_generators': True, 'centre_in_box': True, 'stored_enclosure_certified': True, 'stored_margins_valid': True, 'configuration_consistent': True}
-ALL CERTIFICATES VERIFIED: True
+# step 1: self-test of the runner: invalid checker outputs are rejected and a failed step fails the run
+# command: bash /home/claude/mineur-cubature-square/verify_all.sh --selftest
+REQUIRED BEHAVIOUR OF step():
+  ok      valid output, all conditions True, exit 0: rejected=no
+  ok      no verdict line: rejected=yes
+  ok      verdict PASS but one condition False: rejected=yes
+  ok      verdict PASS but exit status 1: rejected=yes
+  ok      verdict PASS but an expected string is missing: rejected=yes
+  ok      contradictory verdicts PASS and FAIL: rejected=yes
+  ok      verdict line not exact (VERDICT: PASSED): rejected=yes
+  ok      checker crashes before its verdict: rejected=yes
+  ok      a run with one failed step ends with exit status 1
 REQUIRED CONDITIONS:
-  outward rounding of mpmath.iv agrees with exact rational arithmetic = True
-  twelve certificates read = True
-  every certificate passes every check = True
+  every case handled as required = True
 VERDICT: PASS
 # exit status: 0
-# wall time: 5 s
+# wall time: 0 s

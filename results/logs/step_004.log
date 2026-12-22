@@ -1,6 +1,15 @@
-# step 4: rigorous enclosures of the constants of Table 13, compared with the published table
-# command: sh -c python3 verification/error_constants_certified.py >/dev/null && cmp -s results/tab_optimal_rows.tex results/tab_optimal_rows_published.tex && echo ROWS IDENTICAL && echo "VERDICT: PASS"
-ROWS IDENTICAL
+# step 4: checker rejects five kinds of corrupted certificates
+# command: python3 verification/tamper_test.py
+centre shifted by 1e-40: REJECTED {'inclusion': False, 'stored_enclosure_certified': False}
+enclosure endpoint moved: REJECTED {'stored_enclosure_certified': False}
+margin overstated: REJECTED {'stored_margins_valid': False}
+configuration altered: REJECTED {'configuration_consistent': False}
+weight sign flipped: REJECTED {'inclusion': False, 'stored_enclosure_certified': False}
+unmodified certificate accepted: True
+TAMPER TEST PASSED: True
+REQUIRED CONDITIONS:
+  each of the five corrupted certificates is rejected = True
+  the unmodified certificate is accepted = True
 VERDICT: PASS
 # exit status: 0
 # wall time: 0 s

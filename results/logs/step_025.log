@@ -1,16 +1,12 @@
-# step 25: certified classification of the real solutions k=5 cfg=1,2,2,1
-# command: python3 ../classify_certified.py 5 1,2,2,1 sys_k5_1221.ms.par
-(1, 2, 2, 1) real solutions: 8 Counter({(True, False, True): 4, (True, True, False): 4})
-   non-PI: ['W0<0']
-   non-PI: ['W0<0']
-   non-PI: ['A10>1 (node outside the closed square)']
-   non-PI: ['A11>1 (node outside the closed square)']
-   non-PI: ['A10>1 (node outside the closed square)']
-   non-PI: ['A11>1 (node outside the closed square)']
-   non-PI: ['W0<0']
-   non-PI: ['W0<0']
+# step 25: parametrization check (f squarefree, gcd(f,g)=1, sound, separating form recovered) k=5 cfg=1,2,2,1
+# command: python3 ../param_check_hom.py 5 1,2,2,1 sys_k5_1221.ms.par
+{"D": 8, "squarefree": true, "g_coprime_to_f": true, "sound": true, "separating_form_recovered": true, "separating_sign": -1, "separating_form_support": ["W0", "W10", "A10", "W11", "A11", "W20", "A20", "W21", "A21", "W30", "S30", "P30"], "degenerate_solutions_any_criterion": 0, "degeneracies": {"W0=0": 0, "W10=0": 0, "A10=0": 0, "W11=0": 0, "A11=0": 0, "W20=0": 0, "A20=0": 0, "W21=0": 0, "A21=0": 0, "W30=0": 0, "S30^2-4P30=0": 0, "P30=0": 0, "A10=A11": 0, "A20=A21": 0}}
 REQUIRED CONDITIONS:
-  every real solution classified (no undecided sign or comparison) = True
+  f squarefree = True
+  gcd(f, g) = 1 = True
+  sound (every generator vanishes on the parametrization) = True
+  separating linear form recovered, l(x(t)) = t mod f (distinct roots give distinct solutions) = True
+  no degenerate solution = True
 VERDICT: PASS
 # exit status: 0
-# wall time: 1 s
+# wall time: 0 s

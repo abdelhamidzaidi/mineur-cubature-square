@@ -1,8 +1,57 @@
-# step 32: nondegeneracy by ball arithmetic k=6 cfg=0,3,2,2
-# command: python3 ../degen_balls.py 6 0,3,2,2 run_k6_0322.ms.par
-(0, 3, 2, 2) roots 192 expressions checked 4032 undecided 0
+# step 32: certified classification of the real solutions k=6 cfg=0,3,2,2
+# command: python3 ../classify_certified.py 6 0,3,2,2 run_k6_0322.ms.par
+(0, 3, 2, 2) real solutions: 96 Counter({(True, False, False): 48, (False, False, True): 48})
+   non-PI: ['W12<0', 'A12>1 (node outside the closed square)']
+   non-PI: ['W12<0', 'A12>1 (node outside the closed square)']
+   non-PI: ['W12<0', 'A12>1 (node outside the closed square)']
+   non-PI: ['W12<0', 'A12>1 (node outside the closed square)']
+   non-PI: ['W12<0', 'A12>1 (node outside the closed square)']
+   non-PI: ['W12<0', 'A12>1 (node outside the closed square)']
+   non-PI: ['W12<0', 'A12>1 (node outside the closed square)']
+   non-PI: ['W12<0', 'A12>1 (node outside the closed square)']
+   non-PI: ['W11<0', 'A11>1 (node outside the closed square)']
+   non-PI: ['W11<0', 'A11>1 (node outside the closed square)']
+   non-PI: ['W11<0', 'A11>1 (node outside the closed square)']
+   non-PI: ['W11<0', 'A11>1 (node outside the closed square)']
+   non-PI: ['W11<0', 'A11>1 (node outside the closed square)']
+   non-PI: ['W11<0', 'A11>1 (node outside the closed square)']
+   non-PI: ['W11<0', 'A11>1 (node outside the closed square)']
+   non-PI: ['W11<0', 'A11>1 (node outside the closed square)']
+   non-PI: ['W10<0', 'A10>1 (node outside the closed square)']
+   non-PI: ['W10<0', 'A10>1 (node outside the closed square)']
+   non-PI: ['W10<0', 'A10>1 (node outside the closed square)']
+   non-PI: ['W10<0', 'A10>1 (node outside the closed square)']
+   non-PI: ['W10<0', 'A10>1 (node outside the closed square)']
+   non-PI: ['W10<0', 'A10>1 (node outside the closed square)']
+   non-PI: ['W10<0', 'A10>1 (node outside the closed square)']
+   non-PI: ['W10<0', 'A10>1 (node outside the closed square)']
+   non-PI: ['W10<0', 'A10>1 (node outside the closed square)']
+   non-PI: ['W10<0', 'A10>1 (node outside the closed square)']
+   non-PI: ['W10<0', 'A10>1 (node outside the closed square)']
+   non-PI: ['W11<0', 'A11>1 (node outside the closed square)']
+   non-PI: ['W10<0', 'A10>1 (node outside the closed square)']
+   non-PI: ['W11<0', 'A11>1 (node outside the closed square)']
+   non-PI: ['W11<0', 'A11>1 (node outside the closed square)']
+   non-PI: ['W12<0', 'A12>1 (node outside the closed square)']
+   non-PI: ['W11<0', 'A11>1 (node outside the closed square)']
+   non-PI: ['W12<0', 'A12>1 (node outside the closed square)']
+   non-PI: ['W12<0', 'A12>1 (node outside the closed square)']
+   non-PI: ['W12<0', 'A12>1 (node outside the closed square)']
+   non-PI: ['W10<0', 'A10>1 (node outside the closed square)']
+   non-PI: ['W10<0', 'A10>1 (node outside the closed square)']
+   non-PI: ['W10<0', 'A10>1 (node outside the closed square)']
+   non-PI: ['W11<0', 'A11>1 (node outside the closed square)']
+   non-PI: ['W10<0', 'A10>1 (node outside the closed square)']
+   non-PI: ['W11<0', 'A11>1 (node outside the closed square)']
+   non-PI: ['W11<0', 'A11>1 (node outside the closed square)']
+   non-PI: ['W12<0', 'A12>1 (node outside the closed square)']
+   non-PI: ['W11<0', 'A11>1 (node outside the closed square)']
+   non-PI: ['W12<0', 'A12>1 (node outside the closed square)']
+   non-PI: ['W12<0', 'A12>1 (node outside the closed square)']
+   non-PI: ['W12<0', 'A12>1 (node outside the closed square)']
 REQUIRED CONDITIONS:
-  every degeneracy expression excludes 0 at every root = True
+  all deg f roots isolated and simple (real roots certified real; a non-real root gives a non-real solution, since t = l(x) with l real) = True
+  every real solution classified (no undecided sign or comparison) = True
 VERDICT: PASS
 # exit status: 0
-# wall time: 35 s
+# wall time: 33 s

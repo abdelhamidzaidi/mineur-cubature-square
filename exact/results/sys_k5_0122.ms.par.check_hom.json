@@ -3,6 +3,12 @@
  "squarefree": true,
  "g_coprime_to_f": true,
  "sound": true,
+ "separating_form_recovered": true,
+ "separating_sign": -1,
+ "separating_form_support": [
+  "A21",
+  "P31"
+ ],
  "degenerate_solutions_any_criterion": 0,
  "degeneracies": {
   "W10=0": 0,

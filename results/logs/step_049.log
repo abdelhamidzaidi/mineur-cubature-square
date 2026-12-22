@@ -1,17 +1,10 @@
-# step 49: Table 11 counts from the certified classifications
-# command: python3 ../check_counts.py
-degree 13 (0, 2, 3, 2): certified formulas (real nodes, positive, PI) = [1, 1, 0]; table = [1, 1, 0]; divisible by |H_c|=24: True; undecided: 0
-degree 13 (0, 3, 2, 2): certified formulas (real nodes, positive, PI) = [2, 0, 0]; table = [2, 0, 0]; divisible by |H_c|=24: True; undecided: 0
-degree 9 (0, 1, 2, 1): certified formulas (real nodes, positive, PI) = [1, 1, 1]; table = [1, 1, 1]; divisible by |H_c|=2: True; undecided: 0
-degree 9 (0, 2, 1, 1): certified formulas (real nodes, positive, PI) = [2, 2, 1]; table = [2, 2, 1]; divisible by |H_c|=2: True; undecided: 0
-degree 11 (0, 0, 3, 2): certified formulas (real nodes, positive, PI) = [0, 0, 0]; table = [0, 0, 0]; divisible by |H_c|=12: True; undecided: 0
-degree 11 (0, 1, 2, 2): certified formulas (real nodes, positive, PI) = [4, 4, 3]; table = [4, 4, 3]; divisible by |H_c|=4: True; undecided: 0
-degree 11 (0, 2, 1, 2): certified formulas (real nodes, positive, PI) = [0, 0, 0]; table = [0, 0, 0]; divisible by |H_c|=4: True; undecided: 0
-degree 11 (0, 3, 0, 2): certified formulas (real nodes, positive, PI) = [1, 0, 0]; table = [1, 0, 0]; divisible by |H_c|=12: True; undecided: 0
-degree 11 (1, 2, 2, 1): certified formulas (real nodes, positive, PI) = [2, 1, 0]; table = [2, 1, 0]; divisible by |H_c|=4: True; undecided: 0
-TABLE 10 COUNTS CONFIRMED: True
+# step 49: two-stage cofactor certificate of (1,2,2,1): <G> contained in I_c (independent check, FLINT)
+# command: python3 ../chaincert_verify.py nullcert/chain_k5_1221.txt m2cmp/sg_k5_1221.txt
+{'config': (1, 2, 2, 1), 'GJ_in_J': True, 'G_in_ideal_of_GJ_and_R': True, 'G_equals_reference_basis': True, 'nGJ': 29, 'nG': 20, 'G_in_I': True}
 REQUIRED CONDITIONS:
-  counts of Table 11 equal the certified classifications, divisibility by |H_c|, no undecided sign = True
+  cofactor identities of stage 1 (GJ_k = sum_i T1_ik J_i) = True
+  cofactor identities of stage 2 (G_k = sum_i T2_ik (GJ,R)_i) = True
+  G equals the reference reduced basis = True
 VERDICT: PASS
 # exit status: 0
-# wall time: 0 s
+# wall time: 5 s

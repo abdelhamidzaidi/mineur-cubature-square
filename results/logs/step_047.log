@@ -1,10 +1,14 @@
-# step 47: Groebner basis of (1,2,2,1): Buchberger criterion, inputs reduce to 0, vdim 8 (independent check, FLINT)
-# command: python3 ../gb_check.py 5 1,2,2,1 m2cmp/sg_k5_1221.txt 8
-{'config': (1, 2, 2, 1), 'F_in_ideal_of_G': True, 'groebner_basis': True, 'vdim': 8}
+# step 47: negative control: altered cofactor, altered system and wrong configuration must be rejected
+# command: python3 ../tamper_nullcert.py
+altered cofactor: {'config': (0, 3, 1, 1), 'degree': 11, 'generators': 12, 'same_system': True, 'cofactors_ok': False, 'inconsistent': True, 'certificate': '1 = sum_i T_i F_i (after division by the constant G_1)'}
+altered system: {'config': (0, 3, 1, 1), 'degree': 11, 'generators': 12, 'same_system': False, 'cofactors_ok': False, 'inconsistent': True, 'certificate': '1 = sum_i T_i F_i (after division by the constant G_1)'}
+other configuration: rejected by the checker: variables differ from the moment system
+unchanged certificate: {'config': (0, 3, 1, 1), 'degree': 11, 'generators': 12, 'same_system': True, 'cofactors_ok': True, 'inconsistent': True, 'certificate': '1 = sum_i T_i F_i (after division by the constant G_1)'}
 REQUIRED CONDITIONS:
-  F_in_ideal_of_G (every input polynomial reduces to 0) = True
-  groebner_basis (Buchberger criterion) = True
-  vdim == 8 = True
+  altered cofactor rejected (cofactors_ok is False) = True
+  altered system rejected (same_system is False) = True
+  certificate presented for another configuration rejected = True
+  unchanged certificate accepted = True
 VERDICT: PASS
 # exit status: 0
 # wall time: 1 s
