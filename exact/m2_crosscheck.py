@@ -30,3 +30,5 @@ A = set(str(conv(l)) for l in open(f'm2cmp/m2_{tag}.txt').read().split('\n') if 
 B = set(str(conv(l)) for l in open(f'm2cmp/sg_{tag}.txt').read().split('\n') if l.strip())
 print(k, cfg, 'M2 basis size', len(A), 'Singular basis size', len(B), 'identical reduced bases:', A == B,
       'Singular vdim', r2.stdout.split()[-1] if r2.stdout.split() else '?', f'M2 seconds {t1-t0:.0f}', flush=True)
+from verdict import conclude
+conclude([('Macaulay2 and Singular return the same reduced Groebner basis', A == B and len(A) > 0)])

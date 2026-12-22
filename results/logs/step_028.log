@@ -1,0 +1,32 @@
+# step 28: certified classification of the real solutions k=6 cfg=0,2,3,2
+# command: python3 ../classify_certified.py 6 0,2,3,2 run_k6_0232.ms.par
+(0, 2, 3, 2) real solutions: 72 Counter({(True, True, False): 24, (False, True, True): 24, (False, False, True): 24})
+   non-PI: ['A10>1 (node outside the closed square)', 'A21>1 (node outside the closed square)']
+   non-PI: ['A11>1 (node outside the closed square)', 'A21>1 (node outside the closed square)']
+   non-PI: ['A10>1 (node outside the closed square)', 'A20>1 (node outside the closed square)']
+   non-PI: ['A11>1 (node outside the closed square)', 'A20>1 (node outside the closed square)']
+   non-PI: ['A10>1 (node outside the closed square)', 'A22>1 (node outside the closed square)']
+   non-PI: ['A11>1 (node outside the closed square)', 'A22>1 (node outside the closed square)']
+   non-PI: ['A10>1 (node outside the closed square)', 'A20>1 (node outside the closed square)']
+   non-PI: ['A11>1 (node outside the closed square)', 'A20>1 (node outside the closed square)']
+   non-PI: ['A10>1 (node outside the closed square)', 'A22>1 (node outside the closed square)']
+   non-PI: ['A11>1 (node outside the closed square)', 'A22>1 (node outside the closed square)']
+   non-PI: ['A10>1 (node outside the closed square)', 'A21>1 (node outside the closed square)']
+   non-PI: ['A11>1 (node outside the closed square)', 'A21>1 (node outside the closed square)']
+   non-PI: ['A10>1 (node outside the closed square)', 'A21>1 (node outside the closed square)']
+   non-PI: ['A11>1 (node outside the closed square)', 'A21>1 (node outside the closed square)']
+   non-PI: ['A10>1 (node outside the closed square)', 'A20>1 (node outside the closed square)']
+   non-PI: ['A11>1 (node outside the closed square)', 'A20>1 (node outside the closed square)']
+   non-PI: ['A10>1 (node outside the closed square)', 'A22>1 (node outside the closed square)']
+   non-PI: ['A11>1 (node outside the closed square)', 'A22>1 (node outside the closed square)']
+   non-PI: ['A10>1 (node outside the closed square)', 'A20>1 (node outside the closed square)']
+   non-PI: ['A11>1 (node outside the closed square)', 'A20>1 (node outside the closed square)']
+   non-PI: ['A10>1 (node outside the closed square)', 'A22>1 (node outside the closed square)']
+   non-PI: ['A11>1 (node outside the closed square)', 'A22>1 (node outside the closed square)']
+   non-PI: ['A10>1 (node outside the closed square)', 'A21>1 (node outside the closed square)']
+   non-PI: ['A11>1 (node outside the closed square)', 'A21>1 (node outside the closed square)']
+REQUIRED CONDITIONS:
+  every real solution classified (no undecided sign or comparison) = True
+VERDICT: PASS
+# exit status: 0
+# wall time: 32 s

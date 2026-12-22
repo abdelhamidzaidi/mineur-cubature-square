@@ -21,3 +21,5 @@ checks = [corrupt('centre shifted by 1e-40', shift_centre), corrupt('enclosure e
           corrupt('weight sign flipped', flipped_weight)]
 res, _ = V.verify(base); print('unmodified certificate accepted:', V.passed(res))
 print('TAMPER TEST PASSED:', all(checks) and V.passed(res))
+from verdict import conclude
+conclude([('each of the five corrupted certificates is rejected', all(checks) and len(checks) == 5), ('the unmodified certificate is accepted', bool(V.passed(res)))])

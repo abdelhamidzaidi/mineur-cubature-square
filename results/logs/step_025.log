@@ -1,0 +1,16 @@
+# step 25: certified classification of the real solutions k=5 cfg=1,2,2,1
+# command: python3 ../classify_certified.py 5 1,2,2,1 sys_k5_1221.ms.par
+(1, 2, 2, 1) real solutions: 8 Counter({(True, False, True): 4, (True, True, False): 4})
+   non-PI: ['W0<0']
+   non-PI: ['W0<0']
+   non-PI: ['A10>1 (node outside the closed square)']
+   non-PI: ['A11>1 (node outside the closed square)']
+   non-PI: ['A10>1 (node outside the closed square)']
+   non-PI: ['A11>1 (node outside the closed square)']
+   non-PI: ['W0<0']
+   non-PI: ['W0<0']
+REQUIRED CONDITIONS:
+  every real solution classified (no undecided sign or comparison) = True
+VERDICT: PASS
+# exit status: 0
+# wall time: 1 s

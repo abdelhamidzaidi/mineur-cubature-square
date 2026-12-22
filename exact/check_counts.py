@@ -15,3 +15,5 @@ for fn in sorted(glob.glob('*.certified_real.json')):
     ok &= same and free and undec == 0
     print(f"degree {2*k+1} {cfg}: certified formulas (real nodes, positive, PI) = {c}; table = {[s['real_nodes'], s['positive'], s['PI']]}; divisible by |H_c|={perm}: {free}; undecided: {undec}")
 print('TABLE 10 COUNTS CONFIRMED:', ok)
+from verdict import conclude
+conclude([('counts of Table 11 equal the certified classifications, divisibility by |H_c|, no undecided sign', ok)])

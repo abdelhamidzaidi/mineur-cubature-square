@@ -67,3 +67,5 @@ if __name__ == "__main__":
     for r in res:
         if r['real_nodes'] and not (r['positive'] and r['interior']): print('   non-PI:', r['notes'])
         if any('undecided' in n for n in r['notes']): print('   UNDECIDED', r['notes'])
+    from verdict import conclude
+    conclude([('every real solution classified (no undecided sign or comparison)', not any(any('undecided' in n for n in r['notes']) for r in res))])

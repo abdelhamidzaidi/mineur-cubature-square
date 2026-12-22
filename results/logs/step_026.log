@@ -1,0 +1,8 @@
+# step 26: nondegeneracy by ball arithmetic k=5 cfg=1,2,2,1
+# command: python3 ../degen_balls.py 5 1,2,2,1 sys_k5_1221.ms.par
+(1, 2, 2, 1) roots 8 expressions checked 112 undecided 0
+REQUIRED CONDITIONS:
+  every degeneracy expression excludes 0 at every root = True
+VERDICT: PASS
+# exit status: 0
+# wall time: 0 s

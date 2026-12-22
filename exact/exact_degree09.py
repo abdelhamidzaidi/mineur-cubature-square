@@ -16,3 +16,5 @@ for r in range(5):
         d=sum(W*mu(tp,A,B,r,s) for tp,W,A,B in orb)-sp.Rational(4,(2*r+1)*(2*s+1))
         m=sp.minimal_polynomial(d,x); print((2*r,2*s), m); ok &= (m==x)
 print('all moment equations exact:', ok)
+from verdict import conclude
+conclude([('all nine moment equations vanish exactly', bool(ok))])

@@ -57,3 +57,7 @@ def run(k, cfg, parfile):
 if __name__ == "__main__":
     k = int(sys.argv[1]); cfg = tuple(int(c) for c in sys.argv[2].split(',')); pf = sys.argv[3]
     r = run(k, cfg, pf); print(json.dumps(r)); json.dump(r, open(pf + '.check_hom.json', 'w'), indent=1)
+    from verdict import conclude
+    conclude([('f squarefree', r['squarefree'] is True), ('gcd(f, g) = 1', r['g_coprime_to_f'] is True),
+              ('sound (every generator vanishes on the parametrization)', r['sound'] is True),
+              ('no degenerate solution', r['degenerate_solutions_any_criterion'] == 0)])

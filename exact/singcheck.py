@@ -15,3 +15,6 @@ if __name__=="__main__":
     cfgs=[c for N,du,c in configs(k,int(sys.argv[2]))] if len(sys.argv)==3 else [tuple(int(x) for x in sys.argv[3].split(','))]
     for c in cfgs:
         d,v=check(k,c); print(k,c,'dim',d,'vdim',v,flush=True); out.append((c,d,v))
+    if len(sys.argv)==6:
+        from verdict import conclude
+        conclude([(f'dim == {sys.argv[4]}', out[0][1]==int(sys.argv[4])), (f'vdim == {sys.argv[5]}', out[0][2]==int(sys.argv[5]))])

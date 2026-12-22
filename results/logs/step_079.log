@@ -1,0 +1,9 @@
+# step 79: Singular std over Q (deterministic), k=4 cfg=0,1,2,1, expect dim 0 vdim 4
+# command: python3 ../singcheck.py 4 0 0,1,2,1 0 4
+4 (0, 1, 2, 1) dim 0 vdim 4
+REQUIRED CONDITIONS:
+  dim == 0 = True
+  vdim == 4 = True
+VERDICT: PASS
+# exit status: 0
+# wall time: 1 s

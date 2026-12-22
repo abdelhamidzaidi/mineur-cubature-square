@@ -41,4 +41,7 @@ ref = [parse(ctx, names, l, ns) for l in open(gbfile).read().split('\n') if l.st
 same = len(ref) == len(G) and all(any(g == h for h in ref) for g in G) and all(any(g == h for g in G) for h in ref)
 print({'config': (1, 2, 2, 1), 'GJ_in_J': ok1, 'G_in_ideal_of_GJ_and_R': ok2, 'G_equals_reference_basis': same,
        'nGJ': len(GJ), 'nG': len(G), 'G_in_I': ok1 and ok2 and same})
-sys.exit(0 if ok1 and ok2 and same else 1)
+from verdict import conclude
+conclude([('cofactor identities of stage 1 (GJ_k = sum_i T1_ik J_i)', ok1),
+          ('cofactor identities of stage 2 (G_k = sum_i T2_ik (GJ,R)_i)', ok2),
+          ('G equals the reference reduced basis', same)])

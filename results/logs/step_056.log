@@ -1,0 +1,14 @@
+# step 56: Groebner-basis certificate k=4 cfg=0,1,2,1, expect vdim 4 (independent check, FLINT)
+# command: python3 ../nullcert_verify.py 4 0,1,2,1 nullcert/cert_k4_0121.txt 4
+{'config': (0, 1, 2, 1), 'degree': 9, 'generators': 9, 'same_system': True, 'cofactors_ok': True, 'inconsistent': False, 'F_in_ideal_of_G': True, 'groebner_basis': True, 'zero_dimensional': True, 'vdim': 4}
+REQUIRED CONDITIONS:
+  same_system (F rebuilt from the configuration) = True
+  cofactors_ok (G_j = sum_i T_ij F_i for every j) = True
+  consistent (G != {1}) = True
+  F_in_ideal_of_G (every F_i reduces to 0) = True
+  groebner_basis (Buchberger criterion) = True
+  zero_dimensional = True
+  vdim == 4 = True
+VERDICT: PASS
+# exit status: 0
+# wall time: 15 s

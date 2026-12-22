@@ -1,0 +1,12 @@
+# step 51: Theorem 9.5: septic irreducible, factor degrees mod 17
+# command: python3 ../galois_degree11.py
+factorization over Z: (1, [(324930375*x^7 + (-1195540500)*x^6 + 1821078875*x^5 + (-1482474750)*x^4 + 692307380*x^3 + (-183939960)*x^2 + 25506556*x + (-1419144), 1)])
+discriminant factors: {2: 38, 3: 2, 5: 21, 7: 4, 11: 8, 181: 1, 18307: 1, 277785707584513357: 1, 13527502433: 1}
+mod 17 factor degrees: [2, 5]
+REQUIRED CONDITIONS:
+  chi irreducible over Z (one factor of degree 7) = True
+  17 divides neither disc nor leading coefficient = True
+  factor degrees mod 17 are [2, 5] (all multiplicities 1) = True
+VERDICT: PASS
+# exit status: 0
+# wall time: 0 s

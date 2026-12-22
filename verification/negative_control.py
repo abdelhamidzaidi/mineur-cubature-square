@@ -9,3 +9,5 @@ z = list(z); z[5] = z[5] + mp.mpf(10) ** -20
 F, J = F_and_J(mp, k, e['types'], z)
 ins, ratio, K, X = C.krawczyk(k, e['types'], z, J)
 print("inclusion:", ins, "ratio:", mp.nstr(ratio, 3))
+from verdict import conclude
+conclude([('Krawczyk inclusion fails for the shifted centre', ins is False)])

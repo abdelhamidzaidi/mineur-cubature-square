@@ -1,0 +1,17 @@
+# step 53: Proposition 9.3: explicit degree-9 formula
+# command: python3 ../exact_degree09.py
+(0, 0) x
+(2, 0) x
+(2, 2) x
+(4, 0) x
+(4, 2) x
+(4, 4) x
+(6, 0) x
+(6, 2) x
+(8, 0) x
+all moment equations exact: True
+REQUIRED CONDITIONS:
+  all nine moment equations vanish exactly = True
+VERDICT: PASS
+# exit status: 0
+# wall time: 1 s

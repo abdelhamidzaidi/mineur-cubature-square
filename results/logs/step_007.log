@@ -1,0 +1,8 @@
+# step 7: certified classification of the real solutions k=4 cfg=0,1,2,1
+# command: python3 ../classify_certified.py 4 0,1,2,1 sys_k4_0121.ms.par
+(0, 1, 2, 1) real solutions: 4 Counter({(True, True, True): 2, (False, True, True): 2})
+REQUIRED CONDITIONS:
+  every real solution classified (no undecided sign or comparison) = True
+VERDICT: PASS
+# exit status: 0
+# wall time: 1 s

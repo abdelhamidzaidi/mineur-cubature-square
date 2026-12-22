@@ -1,0 +1,8 @@
+# step 29: nondegeneracy by ball arithmetic k=6 cfg=0,2,3,2
+# command: python3 ../degen_balls.py 6 0,2,3,2 run_k6_0232.ms.par
+(0, 2, 3, 2) roots 192 expressions checked 4032 undecided 0
+REQUIRED CONDITIONS:
+  every degeneracy expression excludes 0 at every root = True
+VERDICT: PASS
+# exit status: 0
+# wall time: 35 s

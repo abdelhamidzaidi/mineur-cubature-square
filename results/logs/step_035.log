@@ -1,0 +1,10 @@
+# step 35: Nullstellensatz certificate 1 = sum t_i f_i, k=5 cfg=0,1,1,2 (independent check, FLINT)
+# command: python3 ../nullcert_verify.py 5 0,1,1,2 nullcert/cert_k5_0112.txt inconsistent
+{'config': (0, 1, 1, 2), 'degree': 11, 'generators': 12, 'same_system': True, 'cofactors_ok': True, 'inconsistent': True, 'certificate': '1 = sum_i T_i F_i (after division by the constant G_1)'}
+REQUIRED CONDITIONS:
+  same_system (F rebuilt from the configuration) = True
+  cofactors_ok (G_j = sum_i T_ij F_i for every j) = True
+  inconsistent (G = {1}) = True
+VERDICT: PASS
+# exit status: 0
+# wall time: 1 s

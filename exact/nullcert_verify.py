@@ -87,5 +87,19 @@ def run(k, cfg, fn):
     res.update(inconsistent=False, F_in_ideal_of_G=inI, groebner_basis=spairs, zero_dimensional=None not in pure, vdim=vdim)
     return res
 if __name__ == "__main__":
+    # usage: nullcert_verify.py k n0,n1,n2,n3 certificate [expected vdim, or 'inconsistent']
+    from verdict import conclude
     k = int(sys.argv[1]); cfg = tuple(int(c) for c in sys.argv[2].split(',')); fn = sys.argv[3]
-    print(run(k, cfg, fn))
+    expect = sys.argv[4] if len(sys.argv) > 4 else 'inconsistent'
+    res = run(k, cfg, fn); print(res)
+    cond = [('same_system (F rebuilt from the configuration)', res['same_system']),
+            ('cofactors_ok (G_j = sum_i T_ij F_i for every j)', res['cofactors_ok'])]
+    if expect == 'inconsistent':
+        cond.append(('inconsistent (G = {1})', res['inconsistent']))
+    else:
+        cond += [('consistent (G != {1})', res['inconsistent'] is False),
+                 ('F_in_ideal_of_G (every F_i reduces to 0)', res.get('F_in_ideal_of_G')),
+                 ('groebner_basis (Buchberger criterion)', res.get('groebner_basis')),
+                 ('zero_dimensional', res.get('zero_dimensional')),
+                 (f'vdim == {expect}', res.get('vdim') == int(expect))]
+    conclude(cond)

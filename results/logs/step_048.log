@@ -1,0 +1,10 @@
+# step 48: two-stage cofactor certificate of (1,2,2,1): <G> contained in I_c (independent check, FLINT)
+# command: python3 ../chaincert_verify.py nullcert/chain_k5_1221.txt m2cmp/sg_k5_1221.txt
+{'config': (1, 2, 2, 1), 'GJ_in_J': True, 'G_in_ideal_of_GJ_and_R': True, 'G_equals_reference_basis': True, 'nGJ': 29, 'nG': 20, 'G_in_I': True}
+REQUIRED CONDITIONS:
+  cofactor identities of stage 1 (GJ_k = sum_i T1_ik J_i) = True
+  cofactor identities of stage 2 (G_k = sum_i T2_ik (GJ,R)_i) = True
+  G equals the reference reduced basis = True
+VERDICT: PASS
+# exit status: 0
+# wall time: 5 s

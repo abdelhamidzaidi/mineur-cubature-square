@@ -1,0 +1,8 @@
+# step 13: certified classification of the real solutions k=5 cfg=0,0,3,2
+# command: python3 ../classify_certified.py 5 0,0,3,2 sys_k5_0032.ms.par
+(0, 0, 3, 2) real solutions: 12 Counter({(False, True, True): 12})
+REQUIRED CONDITIONS:
+  every real solution classified (no undecided sign or comparison) = True
+VERDICT: PASS
+# exit status: 0
+# wall time: 0 s

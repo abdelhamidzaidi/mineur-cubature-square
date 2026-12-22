@@ -21,3 +21,5 @@ print("dropped columns:",[names[c] for c in best[0]],"det =",best[1])
 for drop in [(10,11),(9,11),(8,11)]:
     keep=[c for c in range(12) if c not in drop]
     print("drop",[names[c] for c in drop],"det =",sp.nsimplify(sp.simplify(J[:,keep].det())))
+from verdict import conclude
+conclude([('det of the 10x10 minor equals -2^14*sqrt(3)/3^7', sp.simplify(best[1] - (-2**14*sp.sqrt(3)/3**7)) == 0)])

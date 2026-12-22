@@ -1,0 +1,10 @@
+# step 47: Groebner basis of (1,2,2,1): Buchberger criterion, inputs reduce to 0, vdim 8 (independent check, FLINT)
+# command: python3 ../gb_check.py 5 1,2,2,1 m2cmp/sg_k5_1221.txt 8
+{'config': (1, 2, 2, 1), 'F_in_ideal_of_G': True, 'groebner_basis': True, 'vdim': 8}
+REQUIRED CONDITIONS:
+  F_in_ideal_of_G (every input polynomial reduces to 0) = True
+  groebner_basis (Buchberger criterion) = True
+  vdim == 8 = True
+VERDICT: PASS
+# exit status: 0
+# wall time: 1 s

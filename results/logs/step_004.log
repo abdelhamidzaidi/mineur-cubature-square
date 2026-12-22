@@ -1,0 +1,6 @@
+# step 4: rigorous enclosures of the constants of Table 13, compared with the published table
+# command: sh -c python3 verification/error_constants_certified.py >/dev/null && cmp -s results/tab_optimal_rows.tex results/tab_optimal_rows_published.tex && echo ROWS IDENTICAL && echo "VERDICT: PASS"
+ROWS IDENTICAL
+VERDICT: PASS
+# exit status: 0
+# wall time: 0 s

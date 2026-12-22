@@ -28,3 +28,5 @@ for f in sorted(glob.glob('certificate_degree11_0122_A10_*.json')):
 for r in json.load(open('certify_028.json')):
     out.append(f"parametrized solution A10 = {r['A10']}: in certified box: {r['parametrized_solution_in_box']}")
 open('galois_data.txt', 'w').write("\n".join(out) + "\n"); print("\n".join(out))
+from verdict import conclude
+conclude([('three parametrized solutions lie in the certified boxes', sum('in certified box: True' in l for l in out) == 3 and not any('in certified box: False' in l for l in out))])

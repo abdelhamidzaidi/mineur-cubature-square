@@ -2,17 +2,37 @@
 
 Abdelhamid Taieb Zaidi, *Mineur's method revisited: exact cubature formulas on the square and certified formulas through degree 23*.
 
-Version 1.1.0 (November 2026). Compared with release v1.0.0, it adds the degree-13 comparison with the formula of Cools and Haegemans (`computations/compare_degree13.py`); no other file changes except this README, the metadata files and the manifest. The SHA-256 checksum of every file is listed in `MANIFEST.sha256`; check it with `sha256sum -c MANIFEST.sha256`.
+Version 1.2.0 (December 2026), prepared for the revised manuscript. Compared with v1.1.0:
+
+* every checking program now ends with the list of the conditions it requires, each with its value, then a single line `VERDICT: PASS` or `VERDICT: FAIL`, and exits with status 0 or 1 (common module `exact/verdict.py`, copied to `verification/verdict.py`);
+* `exact/nullcert_verify.py` requires `same_system` (the stored equations are the moment equations rebuilt from the configuration) and `cofactors_ok` (every cofactor identity holds) for every certificate, and in addition either `inconsistent`, or the reduction of the inputs to 0, Buchberger's criterion, zero-dimensionality and the expected `vdim`, given on the command line;
+* `verify_all.sh` accepts a check only if the program exits with status 0, prints `VERDICT: PASS`, prints no required condition with the value `False`, and prints the expected strings listed for that check (for every algebraic certificate these include `'same_system': True` and `'cofactors_ok': True`); in v1.1.0 it looked only for one expected string in the output;
+* new negative control `exact/tamper_nullcert.py`: the algebraic checker must reject an altered cofactor, an altered system and a certificate presented for another configuration;
+* new `exact/certificate_stats.py` (sizes, degrees, digits and checking times of the Nullstellensatz certificates, Table A2 in Appendix F of the paper) and `computations/accuracy_recheck80.py` (80-digit check of the accuracy tests, Section 11.3);
+* Figure 3 (`computations/plot_accuracy.py`) now has a separate error scale in each panel;
+* complete runs of `./verify_all.sh` and `./verify_all.sh --full`, with one log file per check in `results/logs/`.
+
+The certificate files and all data files are unchanged from v1.1.0. The SHA-256 checksum of every file is listed in `MANIFEST.sha256`; check it with `sha256sum -c MANIFEST.sha256`.
 
 ## One-command verification
 
-    ./verify_all.sh           # Python only, about 8 minutes on two cores
-    ./verify_all.sh --full    # about 25 minutes; adds the Groebner-basis certificates of four consistent systems marked D
+    ./verify_all.sh           # Python only, about 6 minutes on two cores
+    ./verify_all.sh --full    # about 20 minutes; adds the Groebner-basis certificates of four consistent systems marked D
                               # (regenerated with Singular, up to about 1.3 GB of text, then checked independently),
                               # the Macaulay2/Singular comparison of reduced bases for every system marked D,
                               # and Singular's deterministic std for every system marked D
 
-The script runs every check that supports a rigorous statement of the paper, prints `PASS` or `FAIL` for each, writes the output of each check to `results/verify_*.log`, and ends with `ALL CHECKS PASSED` or the number of failures.
+The script runs every check that supports a rigorous statement of the paper, prints `PASS` or `FAIL` for each with its running time, writes the command, the complete output, the exit status and the time of each check to `results/logs/step_NNN.log`, and ends with `ALL CHECKS PASSED` or the number of failures.
+
+A check passes only if all of the following hold: the program exits with status 0; its output contains the line `VERDICT: PASS`, which the program prints after listing every required condition with its value; no required condition is printed with the value `False`; and every expected string given for the check in `verify_all.sh` occurs in the output. For example, the check of a Nullstellensatz certificate prints
+
+    REQUIRED CONDITIONS:
+      same_system (F rebuilt from the configuration) = True
+      cofactors_ok (G_j = sum_i T_ij F_i for every j) = True
+      inconsistent (G = {1}) = True
+    VERDICT: PASS
+
+and `verify_all.sh` also requires the strings `'same_system': True`, `'cofactors_ok': True` and `'inconsistent': True` in the dictionary printed above these lines.
 
 ## Environment
 
@@ -20,7 +40,7 @@ Python 3.13, mpmath 1.3.0, NumPy 2.5, SciPy 1.18, SymPy 1.14, Matplotlib 3.11, p
 
 Resources: all computations and checks were run on a Linux machine with two cores and 8 GB of memory. `./verify_all.sh` needs only Python with the packages above; `--full` also needs Singular and Macaulay2 on the path.
 
-Expected output: one line `PASS  <check>` per check, grouped by section of the paper, and the final line `ALL CHECKS PASSED`. The output of the clean-directory runs of version 4 is stored in `results/verify_all_output.txt` (default mode) and `results/verify_all_full_output.txt` (`--full`), with their running times.
+Expected output: one line `PASS  <check>` per check, grouped by section of the paper, and the final line `ALL CHECKS PASSED`. The outputs of the runs of version 1.2.0 (22 December 2026) are stored in `results/verify_all_output.txt` (default mode, run in a fresh copy of the repository) and `results/verify_all_full_output.txt` (`--full`), with their running times; the logs of the full run are in `results/logs/`.
 
 ## What is rigorous and what is not
 
@@ -73,7 +93,10 @@ The scripts are in `exact/`; all inputs and outputs are in `exact/results/`. Run
 | `degen_balls.py` | second, independent proof of nondegeneracy: every degeneracy expression excludes 0 on the ball of every complex root; writes `*.degen_balls.json` | P |
 | `check_counts.py` | recomputes the formula counts of Table 11 from the certified classifications, dividing by n1!n2!n3! | P |
 | `nullcert_gen.py` | Singular over Q: reduced Groebner basis G of I (degrevlex) and cofactor matrix T with G = I T (`lift`); for an inconsistent system, G = {1} and T is a Nullstellensatz certificate; writes `nullcert/cert_kK_CCCC.txt` | D |
-| `nullcert_verify.py` | independent checker (FLINT, no Singular): rebuilds the input polynomials from the configuration, checks G = I T by expansion, and, for G different from {1}, that every input reduces to 0 modulo G and that every S-polynomial of G reduces to 0 (Buchberger's criterion); prints vdim | D |
+| `nullcert_verify.py` | independent checker (FLINT, no Singular): rebuilds the input polynomials from the configuration and compares them with the stored ones (`same_system`), checks G = I T by expansion (`cofactors_ok`), and, for G different from {1}, that every input reduces to 0 modulo G and that every S-polynomial of G reduces to 0 (Buchberger's criterion); computes vdim. Usage: `python3 ../nullcert_verify.py k n0,n1,n2,n3 certificate [expected vdim, or inconsistent]`; ends with the required conditions and the verdict | D |
+| `tamper_nullcert.py` | negative control: the checker must reject an altered cofactor coefficient, an altered stored equation and a certificate presented for another configuration, and accept the original | D |
+| `certificate_stats.py` | sizes, degrees, coefficient digits and checking times of the Nullstellensatz certificates (`certificate_stats.csv`; Table A2 of the paper) | |
+| `verdict.py` | common ending of every checker: prints the required conditions and the verdict, sets the exit status | |
 | `gb_check.py` | independent check of a stored reduced Groebner basis: inputs reduce to 0, Buchberger's criterion, vdim; used for (1,2,2,1) | D |
 | `chaincert_gen.py` | two-stage cofactor certificate of (1,2,2,1) with Singular over Q (about 13 s): the reduced basis GJ of the six equations without axis unknowns as combinations of these equations, then the reduced basis G of I_c as combinations of GJ and the six other equations; writes `nullcert/chain_k5_1221.txt` (62 MB). The direct cofactor matrix needs more than 8 GB of memory | D |
 | `chaincert_verify.py` | independent checker (FLINT, no Singular) of the two-stage certificate: both sets of identities by expansion, and equality of G with `m2cmp/sg_k5_1221.txt`; with `gb_check.py` this proves I_c = <G> and vdim 8 | D |
@@ -128,6 +151,8 @@ Paths relative to `exact/results/`. Checkers are run from that directory as `pyt
 `accuracy.py`, `ratio_summary.py`, `plot_accuracy.py`, `gen_accuracy_table.py` (accuracy tests, 40 digits); `error_constants.py` (L(Q) and the constants of the explicit bound, 40 digits); `compare_published.py`, `gen_compare_table.py` (comparison with the formulas of Witherden–Vincent and Diallo–Worku; their data are not redistributed, see the script header for the repositories). Run from this directory.
 
 `compare_methods.py`, `gen_compare_methods_tables.py` (Section 11.4: comparison of constructions on selected integrands in 80-digit arithmetic: this work, Witherden-Vincent, Diallo-Worku, the 25-node formulas of degree 11, tensor Gauss-Legendre, a Tchakaloff-compressed rule, Radon's and Mineur's formulas; writes `results/compare_methods.json` and Tables 18, 19 and 21). Usage: `python3 computations/compare_methods.py <Diallo-Worku published-results/sqr dir> <PyFR quadrules/quad dir>`.
+
+`accuracy_recheck80.py` (Section 8.3 and 11.3: errors of all formulas for f1, f2, f6 recomputed in 80-digit arithmetic and compared with the 40-digit values; output `results/accuracy_recheck80.txt`; largest relative change 7.3e-4, at the smallest error 1.8e-37).
 
 `compare_degree13.py` (Section 11.4, Table 20: the axis-symmetric 34-node formula of degree 13 of Cools and Haegemans, Numerical Integration III (1988), Table 5, also Report TW 97, K.U.Leuven (1987), against the certified 37-node formula of this work, in 80-digit arithmetic; output in `results/compare_degree13_output.txt`). Usage: `python3 computations/compare_degree13.py`.
 

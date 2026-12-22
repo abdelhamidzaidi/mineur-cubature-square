@@ -36,3 +36,7 @@ for s in pis:
     print(res, flush=True); out.append(res)
     json.dump(cert, open(f'certificate_degree11_0122_A10_{key}.json', 'w'), indent=1)
 json.dump(out, open('certify_028.json', 'w'), indent=1)
+from verdict import conclude
+conclude([('three PI formulas certified', len(out) == 3)]
+         + [(f"formula A10={r['A10'][:12]}: Krawczyk inclusion", r['krawczyk'] is True) for r in out]
+         + [(f"formula A10={r['A10'][:12]}: parametrized solution in certified box", r['parametrized_solution_in_box'] is True) for r in out])

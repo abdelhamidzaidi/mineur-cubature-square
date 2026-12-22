@@ -1,0 +1,8 @@
+# step 74: Macaulay2 and Singular return the same reduced Groebner basis, k=5 cfg=1,2,2,1
+# command: python3 ../m2_crosscheck.py 5 1,2,2,1
+5 (1, 2, 2, 1) M2 basis size 20 Singular basis size 20 identical reduced bases: True Singular vdim 8 M2 seconds 13
+REQUIRED CONDITIONS:
+  Macaulay2 and Singular return the same reduced Groebner basis = True
+VERDICT: PASS
+# exit status: 0
+# wall time: 14 s

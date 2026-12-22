@@ -1,0 +1,8 @@
+# step 2: negative control (shifted centre must fail)
+# command: python3 verification/negative_control.py
+inclusion: False ratio: 1.0e+40
+REQUIRED CONDITIONS:
+  Krawczyk inclusion fails for the shifted centre = True
+VERDICT: PASS
+# exit status: 0
+# wall time: 1 s

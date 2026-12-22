@@ -1,0 +1,10 @@
+# step 10: certified classification of the real solutions k=4 cfg=0,2,1,1
+# command: python3 ../classify_certified.py 4 0,2,1,1 sys_k4_0211.ms.par
+(0, 2, 1, 1) real solutions: 4 Counter({(True, True, False): 2, (True, True, True): 2})
+   non-PI: ['A10>1 (node outside the closed square)']
+   non-PI: ['A11>1 (node outside the closed square)']
+REQUIRED CONDITIONS:
+  every real solution classified (no undecided sign or comparison) = True
+VERDICT: PASS
+# exit status: 0
+# wall time: 0 s

@@ -1,0 +1,9 @@
+# step 92: Singular std over Q (deterministic), k=5 cfg=1,2,2,1, expect dim 0 vdim 8
+# command: python3 ../singcheck.py 5 0 1,2,2,1 0 8
+5 (1, 2, 2, 1) dim 0 vdim 8
+REQUIRED CONDITIONS:
+  dim == 0 = True
+  vdim == 8 = True
+VERDICT: PASS
+# exit status: 0
+# wall time: 0 s

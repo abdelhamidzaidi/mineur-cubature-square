@@ -139,11 +139,11 @@ def rounding_selftest(n=2000):
     iv.dps = old
     return ok
 if __name__ == "__main__":
-    print('mpmath', mp.__version__, '| outward-rounding self-test:', rounding_selftest())
-    allok = True
+    rst = rounding_selftest(); print('mpmath', mp.__version__, '| outward-rounding self-test:', rst)
+    allok = True; ncert = 0
     for f in sorted(glob.glob(sys.argv[1] + '/certificate_degree*.json')):
         cert = json.load(open(f)); res, data = verify(cert); print(res, flush=True)
-        allok &= passed(res)
+        allok &= passed(res); ncert += 1
         if cert['degree'] == 5:
             Y, F0, JX, K, X = data
             with open('results/worked_example_degree05.txt', 'w') as g:
@@ -154,3 +154,6 @@ if __name__ == "__main__":
                 g.write('\n'.join(' '.join(str(e) for e in row) for row in JX) + '\n\nX and K(X):\n')
                 g.write('\n'.join(f'X_{i+1} = {X[i]}\nK_{i+1} = {K[i]}' for i in range(len(K))) + '\n')
     print('ALL CERTIFICATES VERIFIED:', allok)
+    from verdict import conclude
+    conclude([('outward rounding of mpmath.iv agrees with exact rational arithmetic', rst is True),
+              ('twelve certificates read', ncert == 12), ('every certificate passes every check', bool(allok))])
